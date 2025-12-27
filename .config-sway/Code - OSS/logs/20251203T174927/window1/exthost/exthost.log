@@ -1,0 +1,126 @@
+2025-12-03 17:49:29.158 [info] Extension host with pid 7398 started
+2025-12-03 17:49:29.158 [info] Skipping acquiring lock for /home/ruchir/.config/Code - OSS/User/workspaceStorage/4b0cab6e257f36d3460dec4dc5ae6f95.
+2025-12-03 17:49:29.223 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2025-12-03 17:49:29.241 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-12-03 17:49:29.272 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2025-12-03 17:49:29.284 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2025-12-03 17:49:29.315 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-12-03 17:49:29.367 [info] Eager extensions activated
+2025-12-03 17:49:29.391 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-12-03 17:49:29.392 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-12-03 17:49:29.403 [info] ExtensionService#_doActivateExtension bradlc.vscode-tailwindcss, startup: false, activationEvent: 'onStartupFinished'
+2025-12-03 17:49:29.427 [info] ExtensionService#_doActivateExtension esbenp.prettier-vscode, startup: false, activationEvent: 'onStartupFinished'
+2025-12-03 17:49:29.477 [info] ExtensionService#_doActivateExtension ritwickdey.LiveServer, startup: false, activationEvent: 'onStartupFinished'
+2025-12-03 17:49:29.568 [warning] [Decorations] CAPPING events from decorations provider vscode.git 10000
+2025-12-03 17:49:30.125 [warning] [Decorations] CAPPING events from decorations provider vscode.git 10000
+2025-12-03 17:49:30.141 [info] ExtensionService#_doActivateExtension vscode.terminal-suggest, startup: false, activationEvent: 'onTerminalShellIntegration:*'
+2025-12-03 17:49:48.072 [info] Extension host terminating: renderer closed the MessagePort
+2025-12-03 17:49:48.076 [info] Extension host with pid 7398 exiting with code 0
+2025-12-03 17:49:48.634 [info] Extension host with pid 7807 started
+2025-12-03 17:49:48.641 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2025-12-03 17:49:48.659 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2025-12-03 17:49:48.662 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2025-12-03 17:49:48.688 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-12-03 17:49:48.729 [info] Eager extensions activated
+2025-12-03 17:49:48.730 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-12-03 17:49:48.731 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-12-03 17:49:48.742 [info] ExtensionService#_doActivateExtension bradlc.vscode-tailwindcss, startup: false, activationEvent: 'onStartupFinished'
+2025-12-03 17:49:48.764 [info] ExtensionService#_doActivateExtension esbenp.prettier-vscode, startup: false, activationEvent: 'onStartupFinished'
+2025-12-03 17:49:48.803 [info] ExtensionService#_doActivateExtension ritwickdey.LiveServer, startup: false, activationEvent: 'onStartupFinished'
+2025-12-03 17:49:57.902 [info] Extension host terminating: renderer closed the MessagePort
+2025-12-03 17:49:57.905 [info] Extension host with pid 7807 exiting with code 0
+2025-12-03 17:49:58.475 [info] Extension host with pid 12850 started
+2025-12-03 17:49:58.475 [info] Skipping acquiring lock for /home/ruchir/.config/Code - OSS/User/workspaceStorage/c085e171abf727a240707bc23865399a.
+2025-12-03 17:49:58.500 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2025-12-03 17:49:58.515 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-12-03 17:49:58.537 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*'
+2025-12-03 17:49:58.544 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-12-03 17:49:58.578 [info] Eager extensions activated
+2025-12-03 17:49:58.579 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-12-03 17:49:58.580 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-12-03 17:49:58.590 [info] ExtensionService#_doActivateExtension esbenp.prettier-vscode, startup: false, activationEvent: 'onStartupFinished'
+2025-12-03 17:50:02.221 [info] ExtensionService#_doActivateExtension vscode.git, startup: false, activationEvent: 'api', root cause: vscode.github
+2025-12-03 17:50:02.281 [info] ExtensionService#_doActivateExtension bradlc.vscode-tailwindcss, startup: false, activationEvent: 'onStartupFinished'
+2025-12-03 17:50:02.303 [info] ExtensionService#_doActivateExtension ritwickdey.LiveServer, startup: false, activationEvent: 'onStartupFinished'
+2025-12-03 17:50:09.358 [info] ExtensionService#_doActivateExtension vscode.extension-editing, startup: false, activationEvent: 'onLanguage:markdown'
+2025-12-03 17:50:09.370 [info] ExtensionService#_doActivateExtension vscode.markdown-language-features, startup: false, activationEvent: 'onLanguage:markdown'
+2025-12-03 17:50:09.715 [info] ExtensionService#_doActivateExtension vscode.markdown-math, startup: false, activationEvent: 'api', root cause: vscode.markdown-language-features
+2025-12-03 17:50:11.848 [info] ExtensionService#_doActivateExtension vscode.terminal-suggest, startup: false, activationEvent: 'onTerminalShellIntegration:*'
+2025-12-03 17:51:04.984 [info] ExtensionService#_doActivateExtension vscode.npm, startup: false, activationEvent: 'onTerminalQuickFixRequest:ms-vscode.npm-command'
+2025-12-03 17:52:31.437 [info] ExtensionService#_doActivateExtension ms-python.python, startup: false, activationEvent: 'onLanguage:python', root cause: ms-python.debugpy
+2025-12-03 17:52:31.540 [info] ExtensionService#_doActivateExtension ms-python.vscode-python-envs, startup: false, activationEvent: 'onLanguage:python'
+2025-12-03 17:52:31.620 [info] ExtensionService#_doActivateExtension ms-python.debugpy, startup: false, activationEvent: 'onLanguage:python'
+2025-12-03 17:52:31.651 [error] Activating extension ms-python.debugpy failed due to an error:
+2025-12-03 17:52:31.651 [error] Error: Extension 'ms-python.debugpy' CANNOT use API proposal: portsAttributes.
+Its package.json#enabledApiProposals-property declares:  but NOT portsAttributes.
+ The missing proposal MUST be added and you must start in extension development mode or use the following command line switch: --enable-proposed-api ms-python.debugpy
+	at T (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:108:34303)
+	at Object.registerPortAttributesProvider (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:210:119658)
+	at t.registerDebugger (/home/ruchir/.vscode-oss/extensions/ms-python.debugpy-2025.14.1-linux-x64/dist/extension.js:2:862293)
+	at e.activate (/home/ruchir/.vscode-oss/extensions/ms-python.debugpy-2025.14.1-linux-x64/dist/extension.js:2:1113992)
+	at EA.kb (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:118:15356)
+	at EA.jb (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:118:15101)
+	at file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:118:13259
+	at async Uy.n (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:114:13382)
+	at async Uy.m (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:114:13345)
+	at async Uy.l (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:114:12801)
+2025-12-03 17:52:32.708 [error] Error: Extension 'ms-python.python' CANNOT use API proposal: testObserver.
+Its package.json#enabledApiProposals-property declares:  but NOT testObserver.
+ The missing proposal MUST be added and you must start in extension development mode or use the following command line switch: --enable-proposed-api ms-python.python
+	at T (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:108:34303)
+	at get testResults (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:210:103150)
+	at x.activate (/home/ruchir/.vscode-oss/extensions/ms-python.python-2025.16.0-universal/out/client/extension.js:2:946549)
+	at /home/ruchir/.vscode-oss/extensions/ms-python.python-2025.16.0-universal/out/client/extension.js:2:2457
+	at Array.map (<anonymous>)
+	at v.activateWorkspace (/home/ruchir/.vscode-oss/extensions/ms-python.python-2025.16.0-universal/out/client/extension.js:2:2447)
+2025-12-03 17:53:38.859 [warning] [Decorations] CAPPING events from decorations provider vscode.git 516
+2025-12-03 18:01:40.704 [warning] [Decorations] CAPPING events from decorations provider vscode.git 520
+2025-12-03 18:01:49.922 [warning] [Decorations] CAPPING events from decorations provider vscode.git 520
+2025-12-03 18:01:54.945 [warning] [Decorations] CAPPING events from decorations provider vscode.git 520
+2025-12-03 18:14:28.886 [warning] [Decorations] CAPPING events from decorations provider vscode.git 520
+2025-12-03 18:14:59.579 [warning] [Decorations] CAPPING events from decorations provider vscode.git 520
+2025-12-03 18:15:27.699 [warning] [Decorations] CAPPING events from decorations provider vscode.git 520
+2025-12-03 18:16:07.109 [warning] [Decorations] CAPPING events from decorations provider vscode.git 520
+2025-12-03 18:16:12.128 [warning] [Decorations] CAPPING events from decorations provider vscode.git 520
+2025-12-03 18:16:17.149 [warning] [Decorations] CAPPING events from decorations provider vscode.git 520
+2025-12-03 18:16:22.169 [warning] [Decorations] CAPPING events from decorations provider vscode.git 520
+2025-12-03 18:16:27.188 [warning] [Decorations] CAPPING events from decorations provider vscode.git 520
+2025-12-03 18:16:34.160 [warning] [Decorations] CAPPING events from decorations provider vscode.git 520
+2025-12-03 18:16:41.859 [warning] [Decorations] CAPPING events from decorations provider vscode.git 520
+2025-12-03 18:16:46.878 [warning] [Decorations] CAPPING events from decorations provider vscode.git 520
+2025-12-03 18:16:51.898 [warning] [Decorations] CAPPING events from decorations provider vscode.git 520
+2025-12-03 18:16:56.917 [warning] [Decorations] CAPPING events from decorations provider vscode.git 520
+2025-12-03 18:17:01.936 [warning] [Decorations] CAPPING events from decorations provider vscode.git 520
+2025-12-03 18:17:06.954 [warning] [Decorations] CAPPING events from decorations provider vscode.git 520
+2025-12-03 18:17:11.975 [warning] [Decorations] CAPPING events from decorations provider vscode.git 520
+2025-12-03 18:17:16.998 [warning] [Decorations] CAPPING events from decorations provider vscode.git 520
+2025-12-03 18:17:22.019 [warning] [Decorations] CAPPING events from decorations provider vscode.git 520
+2025-12-03 18:17:27.060 [warning] [Decorations] CAPPING events from decorations provider vscode.git 520
+2025-12-03 18:17:32.100 [warning] [Decorations] CAPPING events from decorations provider vscode.git 520
+2025-12-03 18:17:37.140 [warning] [Decorations] CAPPING events from decorations provider vscode.git 520
+2025-12-03 18:17:42.177 [warning] [Decorations] CAPPING events from decorations provider vscode.git 520
+2025-12-03 18:17:47.198 [warning] [Decorations] CAPPING events from decorations provider vscode.git 520
+2025-12-03 18:17:53.157 [warning] [Decorations] CAPPING events from decorations provider vscode.git 520
+2025-12-03 18:18:04.907 [warning] [Decorations] CAPPING events from decorations provider vscode.git 520
+2025-12-03 18:19:12.004 [warning] [Decorations] CAPPING events from decorations provider vscode.git 520
+2025-12-03 18:19:17.024 [warning] [Decorations] CAPPING events from decorations provider vscode.git 520
+2025-12-03 18:19:22.044 [warning] [Decorations] CAPPING events from decorations provider vscode.git 520
+2025-12-03 18:19:27.063 [warning] [Decorations] CAPPING events from decorations provider vscode.git 520
+2025-12-03 18:19:32.083 [warning] [Decorations] CAPPING events from decorations provider vscode.git 520
+2025-12-03 18:19:37.120 [warning] [Decorations] CAPPING events from decorations provider vscode.git 520
+2025-12-03 18:19:42.162 [warning] [Decorations] CAPPING events from decorations provider vscode.git 520
+2025-12-03 18:19:47.202 [warning] [Decorations] CAPPING events from decorations provider vscode.git 520
+2025-12-03 18:19:52.243 [warning] [Decorations] CAPPING events from decorations provider vscode.git 520
+2025-12-03 18:20:11.250 [warning] [Decorations] CAPPING events from decorations provider vscode.git 520
+2025-12-03 18:22:14.327 [warning] [Decorations] CAPPING events from decorations provider vscode.git 522
+2025-12-03 18:43:53.650 [warning] [Decorations] CAPPING events from decorations provider vscode.git 523
+2025-12-03 18:44:30.505 [info] ExtensionService#_doActivateExtension vscode.html-language-features, startup: false, activationEvent: 'onLanguage:html'
+2025-12-03 18:51:56.959 [error] [ms-python.python] provider FAILED
+2025-12-03 18:51:56.959 [error] Error: UnboundLocalError: cannot access local variable 'end_index' where it is not associated with a value
+	at ae (/home/ruchir/.vscode-oss/extensions/ms-python.python-2025.16.0-universal/out/client/extension.js:2:2018252)
+	at oe (/home/ruchir/.vscode-oss/extensions/ms-python.python-2025.16.0-universal/out/client/extension.js:2:2016212)
+	at Immediate.<anonymous> (/home/ruchir/.vscode-oss/extensions/ms-python.python-2025.16.0-universal/out/client/extension.js:2:2012506)
+	at process.processImmediate (node:internal/timers:485:21)
+2025-12-03 18:58:02.829 [warning] [Decorations] CAPPING events from decorations provider vscode.git 524
+2025-12-03 18:59:16.391 [warning] [Decorations] CAPPING events from decorations provider vscode.git 1036
+2025-12-03 18:59:35.523 [warning] [Decorations] CAPPING events from decorations provider vscode.git 1036

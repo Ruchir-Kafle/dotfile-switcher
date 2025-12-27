@@ -1,0 +1,7 @@
+# This file is created by ibus-daemon, please do not modify it.
+# This file allows processes on the machine to find the
+# ibus session bus with the below address.
+# If the IBUS_ADDRESS environment variable is set, it will
+# be used rather than this file.
+IBUS_ADDRESS=unix:path=/home/ruchir/.cache/ibus/dbus-68VHgyTJ,guid=3f8a1ec51bae0d90432696f8694f88db
+IBUS_DAEMON_PID=3845

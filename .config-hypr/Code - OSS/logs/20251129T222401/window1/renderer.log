@@ -1,0 +1,33 @@
+2025-11-29 22:24:02.378 [info] Started local extension host with pid 38350.
+2025-11-29 22:24:02.972 [error] Extension 'ms-python.debugpy CANNOT USE these API proposals 'portsAttributes, debugVisualization, contribViewsWelcome'. You MUST start in extension development mode or use the --enable-proposed-api command line flag
+2025-11-29 22:24:02.973 [error] Extension 'ms-python.python CANNOT USE these API proposals 'contribEditorContentMenu, quickPickSortByLabel, testObserver, quickPickItemTooltip, terminalDataWriteEvent, terminalExecuteCommandEvent, codeActionAI, notebookReplDocument, notebookVariableProvider'. You MUST start in extension development mode or use the --enable-proposed-api command line flag
+2025-11-29 22:24:02.973 [error] Extension 'ms-python.vscode-python-envs CANNOT USE these API proposals 'terminalShellEnv'. You MUST start in extension development mode or use the --enable-proposed-api command line flag
+2025-11-29 22:24:02.998 [error] [ms-python.python]: editor/content is a proposed menu identifier. It requires 'package.json#enabledApiProposals: ["contribEditorContentMenu"]' and is only available when running out of dev or with the following command line switch: --enable-proposed-api ms-python.python
+2025-11-29 22:24:04.552 [error] An unknown error occurred. Please consult the log for more details.
+2025-11-29 22:24:05.282 [info] [perf] Render performance baseline is 11ms
+2025-11-29 22:24:41.616 [error] Unable to read file '/home/ruchir/coding/dzip_try_2/coding-gpu/files_to_be_compressed/chr1.txt' (Error: File not modified since): Error: Unable to read file '/home/ruchir/coding/dzip_try_2/coding-gpu/files_to_be_compressed/chr1.txt' (Error: File not modified since)
+    at Kkt.G (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:3828:65819)
+    at Kkt.F (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:3828:65728)
+    at async hxt.L (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:3833:9998)
+    at async hxt.readStream (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:3833:9773)
+    at async Sye.Eb (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1313:12359)
+    at async Sye.resolve (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1313:10834)
+    at async axt.W (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:3833:6644)
+    at async axt.U (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:3833:6077)
+    at async Object.factory (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:3833:4527)
+2025-11-29 22:24:41.617 [info] Extension host (LocalProcess pid: 38350) is unresponsive.
+2025-11-29 22:24:41.641 [info] Extension host (LocalProcess pid: 38350) is responsive.
+2025-11-29 22:24:41.746 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2025-11-29 22:24:42.058 [info] UNRESPONSIVE extension host: starting to profile NOW
+2025-11-29 23:04:52.144 [info] Started local extension host with pid 42650.
+2025-11-29 23:04:52.513 [error] Extension 'ms-python.debugpy CANNOT USE these API proposals 'portsAttributes, debugVisualization, contribViewsWelcome'. You MUST start in extension development mode or use the --enable-proposed-api command line flag
+2025-11-29 23:04:52.513 [error] Extension 'ms-python.python CANNOT USE these API proposals 'contribEditorContentMenu, quickPickSortByLabel, testObserver, quickPickItemTooltip, terminalDataWriteEvent, terminalExecuteCommandEvent, codeActionAI, notebookReplDocument, notebookVariableProvider'. You MUST start in extension development mode or use the --enable-proposed-api command line flag
+2025-11-29 23:04:52.514 [error] Extension 'ms-python.vscode-python-envs CANNOT USE these API proposals 'terminalShellEnv'. You MUST start in extension development mode or use the --enable-proposed-api command line flag
+2025-11-29 23:04:52.530 [error] [ms-python.python]: editor/content is a proposed menu identifier. It requires 'package.json#enabledApiProposals: ["contribEditorContentMenu"]' and is only available when running out of dev or with the following command line switch: --enable-proposed-api ms-python.python
+2025-11-29 23:04:54.753 [info] [perf] Render performance baseline is 12ms
+2025-11-29 23:13:32.193 [info] Started local extension host with pid 56130.
+2025-11-29 23:13:32.236 [error] Extension 'ms-python.debugpy CANNOT USE these API proposals 'portsAttributes, debugVisualization, contribViewsWelcome'. You MUST start in extension development mode or use the --enable-proposed-api command line flag
+2025-11-29 23:13:32.236 [error] Extension 'ms-python.python CANNOT USE these API proposals 'contribEditorContentMenu, quickPickSortByLabel, testObserver, quickPickItemTooltip, terminalDataWriteEvent, terminalExecuteCommandEvent, codeActionAI, notebookReplDocument, notebookVariableProvider'. You MUST start in extension development mode or use the --enable-proposed-api command line flag
+2025-11-29 23:13:32.236 [error] Extension 'ms-python.vscode-python-envs CANNOT USE these API proposals 'terminalShellEnv'. You MUST start in extension development mode or use the --enable-proposed-api command line flag
+2025-11-29 23:13:32.246 [error] [ms-python.python]: editor/content is a proposed menu identifier. It requires 'package.json#enabledApiProposals: ["contribEditorContentMenu"]' and is only available when running out of dev or with the following command line switch: --enable-proposed-api ms-python.python
+2025-11-29 23:13:34.820 [info] [perf] Render performance baseline is 16ms

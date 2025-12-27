@@ -1,0 +1,7 @@
+2025/11/11-01:06:08.019 56d8 Reusing MANIFEST /home/ruchir/.config/discord/WebStorage/2/IndexedDB/indexeddb.leveldb/MANIFEST-000001
+2025/11/11-01:06:08.019 56d8 Recovering log #3
+2025/11/11-01:06:08.019 56d8 Reusing old log /home/ruchir/.config/discord/WebStorage/2/IndexedDB/indexeddb.leveldb/000003.log 
+2025/11/11-01:16:32.494 56c0 Level-0 table #5: started
+2025/11/11-01:16:32.499 56c0 Level-0 table #5: 36536 bytes OK
+2025/11/11-01:16:32.502 56c0 Delete type=0 #3
+2025/11/11-01:16:32.503 56c0 Manual compaction at level-0 from (begin) .. (end); will stop at (end)

@@ -1,0 +1,19 @@
+2025/12/25-02:28:34.241 5807 Reusing MANIFEST /home/ruchir/.config/discord/Local Storage/leveldb/MANIFEST-000001
+2025/12/25-02:28:34.252 5807 Recovering log #88
+2025/12/25-02:28:34.288 5807 Level-0 table #91: started
+2025/12/25-02:28:34.314 5807 Level-0 table #91: 4275235 bytes OK
+2025/12/25-02:28:34.317 5807 Delete type=0 #88
+2025/12/25-02:28:34.317 5808 Compacting 4@0 + 2@1 files
+2025/12/25-02:28:34.370 5808 Generated table #93@0: 22 keys, 4212347 bytes
+2025/12/25-02:28:34.373 5808 Generated table #94@0: 41 keys, 63619 bytes
+2025/12/25-02:28:34.373 5808 Compacted 4@0 + 2@1 files => 4275966 bytes
+2025/12/25-02:28:34.376 5808 compacted to: files[ 0 2 1 0 0 0 0 ]
+2025/12/25-02:28:34.376 5808 Delete type=2 #81
+2025/12/25-02:28:34.376 5808 Delete type=2 #89
+2025/12/25-02:28:34.376 5808 Delete type=2 #91
+2025/12/25-02:28:34.376 5808 Delete type=2 #87
+2025/12/25-02:28:34.376 5808 Delete type=2 #84
+2025/12/25-02:28:34.376 5808 Delete type=2 #82
+2025/12/25-02:39:28.409 5808 Level-0 table #96: started
+2025/12/25-02:39:28.490 5808 Level-0 table #96: 4278546 bytes OK
+2025/12/25-02:39:28.494 5808 Delete type=0 #92

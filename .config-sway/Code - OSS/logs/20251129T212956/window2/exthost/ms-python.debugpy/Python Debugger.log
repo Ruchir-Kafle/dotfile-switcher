@@ -1,0 +1,13 @@
+2025-11-29 22:01:21.198 [error] sendDebugpySuccessActivationTelemetry() failed. [Error: Extension 'ms-python.debugpy' CANNOT use API proposal: portsAttributes.
+Its package.json#enabledApiProposals-property declares:  but NOT portsAttributes.
+ The missing proposal MUST be added and you must start in extension development mode or use the following command line switch: --enable-proposed-api ms-python.debugpy
+	at T (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:108:34303)
+	at Object.registerPortAttributesProvider (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:210:119658)
+	at t.registerDebugger (/home/ruchir/.vscode-oss/extensions/ms-python.debugpy-2025.14.1-linux-x64/dist/extension.js:2:862293)
+	at e.activate (/home/ruchir/.vscode-oss/extensions/ms-python.debugpy-2025.14.1-linux-x64/dist/extension.js:2:1113992)
+	at EA.kb (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:118:15356)
+	at EA.jb (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:118:15101)
+	at file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:118:13259
+	at async Uy.n (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:114:13382)
+	at async Uy.m (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:114:13345)
+	at async Uy.l (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:114:12801)]

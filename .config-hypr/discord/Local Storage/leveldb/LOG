@@ -1,0 +1,6 @@
+2025/12/27-03:50:22.130 96b2 Reusing MANIFEST /home/ruchir/.config/discord/Local Storage/leveldb/MANIFEST-000001
+2025/12/27-03:50:22.144 96b2 Recovering log #125
+2025/12/27-03:50:22.144 96b2 Reusing old log /home/ruchir/.config/discord/Local Storage/leveldb/000125.log 
+2025/12/27-03:51:22.165 96b3 Level-0 table #129: started
+2025/12/27-03:51:22.168 96b3 Level-0 table #129: 50082 bytes OK
+2025/12/27-03:51:22.172 96b3 Delete type=0 #125

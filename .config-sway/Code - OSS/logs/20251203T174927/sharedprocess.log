@@ -1,0 +1,7 @@
+2025-12-03 17:49:33.016 [info] Getting Manifest... esbenp.prettier-vscode
+2025-12-03 17:49:33.913 [info] Installing extension: esbenp.prettier-vscode {"productVersion":{"version":"1.106.1","date":"2025-11-18T19:52:01.708Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/ruchir/.vscode-oss/extensions/extensions.json","path":"/home/ruchir/.vscode-oss/extensions/extensions.json","scheme":"vscode-userdata"}}
+2025-12-03 17:49:35.225 [info] Extension signature verification result for esbenp.prettier-vscode: Success. Executed: true. Duration: 353ms.
+2025-12-03 17:49:35.291 [info] Extracted extension to file:///home/ruchir/.vscode-oss/extensions/esbenp.prettier-vscode-11.0.2-universal: esbenp.prettier-vscode
+2025-12-03 17:49:35.295 [info] Renamed to /home/ruchir/.vscode-oss/extensions/esbenp.prettier-vscode-11.0.2-universal
+2025-12-03 17:49:35.303 [info] Marked extension as removed esbenp.prettier-vscode-11.0.0-universal
+2025-12-03 17:49:35.307 [info] Extension installed successfully: esbenp.prettier-vscode vscode-userdata:/home/ruchir/.vscode-oss/extensions/extensions.json

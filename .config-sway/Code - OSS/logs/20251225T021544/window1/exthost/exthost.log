@@ -1,0 +1,11 @@
+2025-12-25 02:15:45.187 [info] Extension host with pid 13857 started
+2025-12-25 02:15:45.231 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2025-12-25 02:15:45.249 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*'
+2025-12-25 02:15:45.252 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-12-25 02:15:45.285 [info] Eager extensions activated
+2025-12-25 02:15:45.285 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-12-25 02:15:45.286 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-12-25 02:15:45.296 [info] ExtensionService#_doActivateExtension esbenp.prettier-vscode, startup: false, activationEvent: 'onStartupFinished'
+2025-12-25 02:16:25.684 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-12-25 02:16:41.417 [info] Extension host terminating: renderer closed the MessagePort
+2025-12-25 02:16:41.422 [info] Extension host with pid 13857 exiting with code 0

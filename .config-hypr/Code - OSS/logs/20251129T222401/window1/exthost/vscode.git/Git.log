@@ -1,0 +1,495 @@
+2025-11-29 22:24:03.674 [info] [main] Log level: Info
+2025-11-29 22:24:03.674 [info] [main] Validating found git in: "git"
+2025-11-29 22:24:03.674 [info] [main] Using git "2.52.0" from "git"
+2025-11-29 22:24:03.674 [info] [Model][doInitialScan] Initial repository scan started
+2025-11-29 22:24:03.674 [info] > git rev-parse --show-toplevel [6ms]
+2025-11-29 22:24:03.674 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [3ms]
+2025-11-29 22:24:03.674 [info] [Model][openRepository] Opened repository (path): /home/ruchir/coding/dzip_try_2
+2025-11-29 22:24:03.674 [info] [Model][openRepository] Opened repository (real path): /home/ruchir/coding/dzip_try_2
+2025-11-29 22:24:03.674 [info] [Model][openRepository] Opened repository (kind): repository
+2025-11-29 22:24:03.674 [info] > git rev-parse --show-toplevel [3ms]
+2025-11-29 22:24:03.674 [info] > git config --get commit.template [5ms]
+2025-11-29 22:24:03.674 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [1ms]
+2025-11-29 22:24:03.674 [info] > git rev-parse --show-toplevel [4ms]
+2025-11-29 22:24:03.674 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/dzip_try_2/.git/refs/remotes/origin/master'
+2025-11-29 22:24:03.674 [info] > git rev-parse refs/remotes/origin/master [3ms]
+2025-11-29 22:24:03.674 [info] > git rev-parse --show-toplevel [10ms]
+2025-11-29 22:24:03.677 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [7ms]
+2025-11-29 22:24:03.678 [info] > git rev-parse --show-toplevel [1ms]
+2025-11-29 22:24:03.766 [info] > git rev-parse --show-toplevel [86ms]
+2025-11-29 22:24:03.793 [info] > git status -z -uall [126ms]
+2025-11-29 22:24:03.803 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [3ms]
+2025-11-29 22:24:03.805 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [14ms]
+2025-11-29 22:24:03.807 [info] [Model][openRepository] Opened repository (path): /home/ruchir/coding/dzip_try_2/libbsc
+2025-11-29 22:24:03.807 [info] [Model][openRepository] Opened repository (real path): /home/ruchir/coding/dzip_try_2/libbsc
+2025-11-29 22:24:03.807 [info] [Model][openRepository] Opened repository (kind): repository
+2025-11-29 22:24:03.816 [info] > git config --get --local branch.master.vscode-merge-base [11ms]
+2025-11-29 22:24:03.820 [info] > git config --get commit.template [17ms]
+2025-11-29 22:24:03.821 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/origin/master refs/remotes/origin/master [2ms]
+2025-11-29 22:24:03.824 [info] > git rev-parse --show-toplevel [11ms]
+2025-11-29 22:24:03.824 [info] [Model][doInitialScan] Initial repository scan completed - repositories (2), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-11-29 22:24:03.825 [info] > git config --get commit.template [14ms]
+2025-11-29 22:24:03.831 [info] > git merge-base refs/heads/master refs/remotes/origin/master [7ms]
+2025-11-29 22:24:03.838 [info] > git diff --name-status -z --diff-filter=ADMR --find-renames=50% a177031dcc5b4fa7f3a4a4b294e8642b4d713f6e...refs/remotes/origin/master -- [4ms]
+2025-11-29 22:24:03.839 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [9ms]
+2025-11-29 22:24:03.842 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/dzip_try_2/.git/refs/remotes/origin/master'
+2025-11-29 22:24:03.842 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [4ms]
+2025-11-29 22:24:03.845 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/dzip_try_2/libbsc/.git/refs/remotes/origin/master'
+2025-11-29 22:24:03.846 [info] > git rev-parse refs/remotes/origin/master [3ms]
+2025-11-29 22:24:03.852 [info] > git rev-parse refs/remotes/origin/master [6ms]
+2025-11-29 22:24:03.858 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [7ms]
+2025-11-29 22:24:03.859 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2025-11-29 22:24:03.863 [info] > git status -z -uall [9ms]
+2025-11-29 22:24:03.875 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [5ms]
+2025-11-29 22:24:03.881 [info] > git config --get --local branch.master.vscode-merge-base [3ms]
+2025-11-29 22:24:03.881 [warning] [Git][config] git config failed: Failed to execute git
+2025-11-29 22:24:03.883 [info] > git config --get commit.template [8ms]
+2025-11-29 22:24:03.890 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [4ms]
+2025-11-29 22:24:03.890 [info] > git reflog master --grep-reflog=branch: Created from *. [7ms]
+2025-11-29 22:24:03.897 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/dzip_try_2/libbsc/.git/refs/remotes/origin/master'
+2025-11-29 22:24:03.897 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [4ms]
+2025-11-29 22:24:03.899 [info] > git rev-parse refs/remotes/origin/master [2ms]
+2025-11-29 22:24:03.904 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/origin/master refs/remotes/origin/master [5ms]
+2025-11-29 22:24:03.907 [info] > git status -z -uall [6ms]
+2025-11-29 22:24:03.907 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
+2025-11-29 22:24:03.908 [info] > git config --add --local branch.master.vscode-merge-base origin/master [2ms]
+2025-11-29 22:24:03.916 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [3ms]
+2025-11-29 22:24:03.916 [info] > git config --get commit.template [5ms]
+2025-11-29 22:24:03.919 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/dzip_try_2/libbsc/.git/refs/remotes/origin/master'
+2025-11-29 22:24:03.919 [info] > git rev-parse refs/remotes/origin/master [0ms]
+2025-11-29 22:24:03.925 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2025-11-29 22:24:03.926 [info] > git status -z -uall [5ms]
+2025-11-29 22:24:03.933 [info] > git merge-base refs/heads/master refs/remotes/origin/master [4ms]
+2025-11-29 22:24:03.936 [info] > git merge-base refs/heads/master refs/remotes/origin/master [3ms]
+2025-11-29 22:24:03.939 [info] > git diff --name-status -z --diff-filter=ADMR --find-renames=50% 44df278d1aeebc9e5fe60956084c11a907518be6...refs/remotes/origin/master -- [3ms]
+2025-11-29 22:24:03.940 [info] > git diff --name-status -z --diff-filter=ADMR --find-renames=50% 44df278d1aeebc9e5fe60956084c11a907518be6...refs/remotes/origin/master -- [1ms]
+2025-11-29 22:24:03.985 [info] > git status -z -uall [137ms]
+2025-11-29 22:24:04.164 [info] > git check-ignore -v -z --stdin [1ms]
+2025-11-29 22:24:04.295 [info] > git show --textconv :coding-gpu/compress_adaptive.py [3ms]
+2025-11-29 22:24:04.295 [info] > git ls-files --stage -- coding-gpu/compress_adaptive.py [0ms]
+2025-11-29 22:24:04.298 [info] > git cat-file -s 3ee4a72d0e99cdba2e3c13f8cedcbb76a7260538 [0ms]
+2025-11-29 22:24:04.318 [info] > git blame --root --incremental a177031dcc5b4fa7f3a4a4b294e8642b4d713f6e -- coding-gpu/compress_adaptive.py [2ms]
+2025-11-29 22:24:34.400 [info] > git check-ignore -v -z --stdin [1ms]
+2025-11-29 22:24:37.348 [info] > git check-ignore -v -z --stdin [1ms]
+2025-11-29 22:24:37.980 [info] > git config --get commit.template [2ms]
+2025-11-29 22:24:37.980 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [1ms]
+2025-11-29 22:24:37.983 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/dzip_try_2/.git/refs/remotes/origin/master'
+2025-11-29 22:24:37.983 [info] > git rev-parse refs/remotes/origin/master [0ms]
+2025-11-29 22:24:37.988 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [0ms]
+2025-11-29 22:24:38.105 [info] > git status -z -uall [120ms]
+2025-11-29 22:24:41.949 [info] > git show --textconv :coding-gpu/compress_adaptive.py [2ms]
+2025-11-29 22:24:41.950 [info] > git ls-files --stage -- coding-gpu/compress_adaptive.py [1ms]
+2025-11-29 22:24:41.953 [info] > git cat-file -s 3ee4a72d0e99cdba2e3c13f8cedcbb76a7260538 [1ms]
+2025-11-29 22:25:22.712 [info] > git config --get commit.template [13ms]
+2025-11-29 22:25:22.712 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2025-11-29 22:25:22.722 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/dzip_try_2/.git/refs/remotes/origin/master'
+2025-11-29 22:25:22.723 [info] > git rev-parse refs/remotes/origin/master [1ms]
+2025-11-29 22:25:22.738 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2025-11-29 22:25:22.857 [info] > git status -z -uall [127ms]
+2025-11-29 22:26:20.778 [info] > git check-ignore -v -z --stdin [14ms]
+2025-11-29 22:26:20.780 [info] > git check-ignore -v -z --stdin [4ms]
+2025-11-29 22:26:24.421 [info] > git check-ignore -v -z --stdin [3ms]
+2025-11-29 22:26:25.266 [info] > git check-ignore -v -z --stdin [3ms]
+2025-11-29 22:26:39.595 [info] > git config --get commit.template [1ms]
+2025-11-29 22:26:39.598 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [1ms]
+2025-11-29 22:26:39.601 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/dzip_try_2/.git/refs/remotes/origin/master'
+2025-11-29 22:26:39.601 [info] > git rev-parse refs/remotes/origin/master [0ms]
+2025-11-29 22:26:39.606 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2025-11-29 22:26:39.726 [info] > git status -z -uall [123ms]
+2025-11-29 22:26:48.325 [info] > git config --get commit.template [1ms]
+2025-11-29 22:26:48.328 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [1ms]
+2025-11-29 22:26:48.330 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/dzip_try_2/.git/refs/remotes/origin/master'
+2025-11-29 22:26:48.331 [info] > git rev-parse refs/remotes/origin/master [1ms]
+2025-11-29 22:26:48.336 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2025-11-29 22:26:48.451 [info] > git status -z -uall [118ms]
+2025-11-29 22:26:50.750 [info] > git check-ignore -v -z --stdin [1ms]
+2025-11-29 22:27:58.558 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z --shortstat --diff-merges=first-parent -n50 --skip=0 --topo-order --decorate=full --stdin [79ms]
+2025-11-29 22:27:58.590 [info] > git merge-base master origin/master [1ms]
+2025-11-29 22:27:59.057 [info] > git check-ignore -v -z --stdin [3ms]
+2025-11-29 22:28:03.891 [info] > git config --get commit.template [4ms]
+2025-11-29 22:28:03.891 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [1ms]
+2025-11-29 22:28:03.893 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/dzip_try_2/.git/refs/remotes/origin/master'
+2025-11-29 22:28:03.894 [info] > git rev-parse refs/remotes/origin/master [1ms]
+2025-11-29 22:28:03.900 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2025-11-29 22:28:04.022 [info] > git status -z -uall [126ms]
+2025-11-29 22:28:08.542 [info] > git config --get commit.template [3ms]
+2025-11-29 22:28:08.543 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [1ms]
+2025-11-29 22:28:08.545 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/dzip_try_2/.git/refs/remotes/origin/master'
+2025-11-29 22:28:08.546 [info] > git rev-parse refs/remotes/origin/master [1ms]
+2025-11-29 22:28:08.551 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2025-11-29 22:28:08.664 [info] > git status -z -uall [116ms]
+2025-11-29 22:28:11.084 [info] > git config --get commit.template [0ms]
+2025-11-29 22:28:11.088 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [1ms]
+2025-11-29 22:28:11.091 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/dzip_try_2/.git/refs/remotes/origin/master'
+2025-11-29 22:28:11.091 [info] > git rev-parse refs/remotes/origin/master [0ms]
+2025-11-29 22:28:11.096 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [0ms]
+2025-11-29 22:28:11.214 [info] > git status -z -uall [121ms]
+2025-11-29 22:28:16.858 [info] > git add -A -- coding-gpu/model [125ms]
+2025-11-29 22:28:16.865 [info] > git config --get commit.template [3ms]
+2025-11-29 22:28:16.866 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [1ms]
+2025-11-29 22:28:16.868 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/dzip_try_2/.git/refs/remotes/origin/master'
+2025-11-29 22:28:16.868 [info] > git rev-parse refs/remotes/origin/master [0ms]
+2025-11-29 22:28:16.873 [info] > git status -z -uall [2ms]
+2025-11-29 22:28:16.874 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2025-11-29 22:28:18.007 [info] > git config --get commit.template [10ms]
+2025-11-29 22:28:18.007 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2025-11-29 22:28:18.015 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/dzip_try_2/.git/refs/remotes/origin/master'
+2025-11-29 22:28:18.018 [info] > git rev-parse refs/remotes/origin/master [3ms]
+2025-11-29 22:28:18.032 [info] > git status -z -uall [5ms]
+2025-11-29 22:28:18.033 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2025-11-29 22:28:18.093 [info] > git ls-files --stage -- coding-gpu/compress_adaptive.py [0ms]
+2025-11-29 22:28:18.097 [info] > git cat-file -s 3ee4a72d0e99cdba2e3c13f8cedcbb76a7260538 [1ms]
+2025-11-29 22:28:18.101 [info] > git show --textconv :coding-gpu/compress_adaptive.py [1ms]
+2025-11-29 22:28:20.451 [info] > git branch [3ms]
+2025-11-29 22:28:20.464 [info] > git reset -q HEAD -- coding-gpu/model [5ms]
+2025-11-29 22:28:20.487 [info] > git config --get commit.template [11ms]
+2025-11-29 22:28:20.489 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [3ms]
+2025-11-29 22:28:20.499 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/dzip_try_2/.git/refs/remotes/origin/master'
+2025-11-29 22:28:20.501 [info] > git rev-parse refs/remotes/origin/master [2ms]
+2025-11-29 22:28:20.521 [info] > git status -z -uall [10ms]
+2025-11-29 22:28:20.522 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2025-11-29 22:28:21.652 [info] > git ls-files --stage -- coding-gpu/compress_adaptive.py [3ms]
+2025-11-29 22:28:21.666 [info] > git cat-file -s 3ee4a72d0e99cdba2e3c13f8cedcbb76a7260538 [4ms]
+2025-11-29 22:28:21.684 [info] > git show --textconv :coding-gpu/compress_adaptive.py [4ms]
+2025-11-29 22:28:23.056 [info] > git config --get commit.template [11ms]
+2025-11-29 22:28:23.058 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [3ms]
+2025-11-29 22:28:23.066 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/dzip_try_2/.git/refs/remotes/origin/master'
+2025-11-29 22:28:23.069 [info] > git rev-parse refs/remotes/origin/master [3ms]
+2025-11-29 22:28:23.078 [info] > git status -z -uall [6ms]
+2025-11-29 22:28:23.079 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2025-11-29 22:28:33.569 [info] > git config --get commit.template [3ms]
+2025-11-29 22:28:33.569 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [1ms]
+2025-11-29 22:28:33.571 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/dzip_try_2/.git/refs/remotes/origin/master'
+2025-11-29 22:28:33.572 [info] > git rev-parse refs/remotes/origin/master [1ms]
+2025-11-29 22:28:33.577 [info] > git status -z -uall [3ms]
+2025-11-29 22:28:33.578 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2025-11-29 22:28:34.661 [info] > git config --get commit.template [12ms]
+2025-11-29 22:28:34.663 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [3ms]
+2025-11-29 22:28:34.669 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/dzip_try_2/.git/refs/remotes/origin/master'
+2025-11-29 22:28:34.672 [info] > git rev-parse refs/remotes/origin/master [3ms]
+2025-11-29 22:28:34.687 [info] > git status -z -uall [5ms]
+2025-11-29 22:28:34.688 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
+2025-11-29 22:28:38.639 [info] > git config --get commit.template [3ms]
+2025-11-29 22:28:38.640 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [1ms]
+2025-11-29 22:28:38.642 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/dzip_try_2/.git/refs/remotes/origin/master'
+2025-11-29 22:28:38.643 [info] > git rev-parse refs/remotes/origin/master [1ms]
+2025-11-29 22:28:38.647 [info] > git status -z -uall [2ms]
+2025-11-29 22:28:38.648 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2025-11-29 22:28:39.730 [info] > git config --get commit.template [12ms]
+2025-11-29 22:28:39.731 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2025-11-29 22:28:39.739 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/dzip_try_2/.git/refs/remotes/origin/master'
+2025-11-29 22:28:39.742 [info] > git rev-parse refs/remotes/origin/master [4ms]
+2025-11-29 22:28:39.761 [info] > git status -z -uall [10ms]
+2025-11-29 22:28:39.762 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2025-11-29 22:28:42.927 [info] > git config --get commit.template [3ms]
+2025-11-29 22:28:42.927 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [1ms]
+2025-11-29 22:28:42.930 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/dzip_try_2/.git/refs/remotes/origin/master'
+2025-11-29 22:28:42.930 [info] > git rev-parse refs/remotes/origin/master [0ms]
+2025-11-29 22:28:42.935 [info] > git status -z -uall [3ms]
+2025-11-29 22:28:42.936 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2025-11-29 22:28:44.784 [info] > git config --get commit.template [10ms]
+2025-11-29 22:28:44.786 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [3ms]
+2025-11-29 22:28:44.792 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/dzip_try_2/.git/refs/remotes/origin/master'
+2025-11-29 22:28:44.795 [info] > git rev-parse refs/remotes/origin/master [3ms]
+2025-11-29 22:28:44.811 [info] > git status -z -uall [11ms]
+2025-11-29 22:28:44.813 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2025-11-29 22:28:50.797 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z --shortstat --diff-merges=first-parent -n50 --skip=0 --topo-order --decorate=full --stdin [31ms]
+2025-11-29 22:28:50.813 [info] > git merge-base master origin/master [1ms]
+2025-11-29 22:29:10.865 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z --shortstat --diff-merges=first-parent -n50 --skip=0 --topo-order --decorate=full --stdin [76ms]
+2025-11-29 22:29:10.879 [info] > git merge-base master origin/master [1ms]
+2025-11-29 22:29:25.037 [info] > git add -A -- . [2763ms]
+2025-11-29 22:29:25.037 [info] warning: adding embedded git repository: libbsc
+hint: You've added another git repository inside your current repository.
+hint: Clones of the outer repository will not contain the contents of
+hint: the embedded repository and will not know how to obtain it.
+hint: If you meant to add a submodule, use:
+hint:
+hint: 	git submodule add <url> libbsc
+hint:
+hint: If you added this path by mistake, you can remove it from the
+hint: index with:
+hint:
+hint: 	git rm --cached libbsc
+hint:
+hint: See "git help submodule" for more information.
+hint: Disable this message with "git config set advice.addEmbeddedRepo false"
+2025-11-29 22:29:25.044 [info] > git -c user.useConfigOnly=true commit --quiet --allow-empty-message --file - [4ms]
+2025-11-29 22:29:25.047 [info] > git config --get commit.template [0ms]
+2025-11-29 22:29:25.051 [info] > git config --get commit.template [1ms]
+2025-11-29 22:29:25.055 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [1ms]
+2025-11-29 22:29:25.057 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/dzip_try_2/.git/refs/remotes/origin/master'
+2025-11-29 22:29:25.058 [info] > git rev-parse refs/remotes/origin/master [1ms]
+2025-11-29 22:29:25.063 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2025-11-29 22:29:25.067 [info] > git status -z -uall [7ms]
+2025-11-29 22:29:25.076 [info] > git merge-base refs/heads/master refs/remotes/origin/master [2ms]
+2025-11-29 22:29:25.079 [info] > git blame --root --incremental d5f9ad5105df7802dc8b9b1f99050eecfb72b902 -- coding-gpu/compress_adaptive.py [8ms]
+2025-11-29 22:29:25.080 [info] > git diff --name-status -z --diff-filter=ADMR --find-renames=50% a177031dcc5b4fa7f3a4a4b294e8642b4d713f6e...refs/remotes/origin/master -- [1ms]
+2025-11-29 22:29:25.097 [info] > git config --get commit.template [3ms]
+2025-11-29 22:29:25.097 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [1ms]
+2025-11-29 22:29:25.100 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/dzip_try_2/.git/refs/remotes/origin/master'
+2025-11-29 22:29:25.101 [info] > git rev-parse refs/remotes/origin/master [1ms]
+2025-11-29 22:29:25.106 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2025-11-29 22:29:25.109 [info] > git status -z -uall [6ms]
+2025-11-29 22:29:26.023 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z --shortstat --diff-merges=first-parent -n50 --skip=0 --topo-order --decorate=full --stdin [933ms]
+2025-11-29 22:29:26.038 [info] > git merge-base master origin/master [1ms]
+2025-11-29 22:29:26.140 [info] > git config --get commit.template [13ms]
+2025-11-29 22:29:26.142 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [3ms]
+2025-11-29 22:29:26.153 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/dzip_try_2/.git/refs/remotes/origin/master'
+2025-11-29 22:29:26.155 [info] > git rev-parse refs/remotes/origin/master [3ms]
+2025-11-29 22:29:26.174 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2025-11-29 22:29:26.181 [info] > git status -z -uall [20ms]
+2025-11-29 22:29:26.230 [info] > git ls-files --stage -- coding-gpu/compress_adaptive.py [2ms]
+2025-11-29 22:29:26.243 [info] > git cat-file -s 3ee4a72d0e99cdba2e3c13f8cedcbb76a7260538 [3ms]
+2025-11-29 22:29:26.262 [info] > git show --textconv :coding-gpu/compress_adaptive.py [4ms]
+2025-11-29 22:35:44.699 [info] > git config --get commit.template [1ms]
+2025-11-29 22:35:44.703 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [1ms]
+2025-11-29 22:35:44.706 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/dzip_try_2/.git/refs/remotes/origin/master'
+2025-11-29 22:35:44.706 [info] > git rev-parse refs/remotes/origin/master [0ms]
+2025-11-29 22:35:44.714 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2025-11-29 22:35:44.714 [info] > git status -z -uall [5ms]
+2025-11-29 22:37:47.755 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z --shortstat --diff-merges=first-parent -n50 --skip=0 --topo-order --decorate=full --stdin [953ms]
+2025-11-29 22:37:47.771 [info] > git merge-base master origin/master [1ms]
+2025-11-29 22:37:51.499 [info] > git config --get commit.template [3ms]
+2025-11-29 22:37:51.499 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [1ms]
+2025-11-29 22:37:51.502 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/dzip_try_2/.git/refs/remotes/origin/master'
+2025-11-29 22:37:51.502 [info] > git rev-parse refs/remotes/origin/master [0ms]
+2025-11-29 22:37:51.508 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2025-11-29 22:37:51.511 [info] > git status -z -uall [7ms]
+2025-11-29 22:37:52.592 [info] > git config --get commit.template [13ms]
+2025-11-29 22:37:52.594 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [3ms]
+2025-11-29 22:37:52.603 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/dzip_try_2/.git/refs/remotes/origin/master'
+2025-11-29 22:37:52.606 [info] > git rev-parse refs/remotes/origin/master [3ms]
+2025-11-29 22:37:52.630 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
+2025-11-29 22:37:52.638 [info] > git status -z -uall [22ms]
+2025-11-29 22:37:54.417 [info] > git config --get commit.template [1ms]
+2025-11-29 22:37:54.421 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2025-11-29 22:37:54.424 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/dzip_try_2/.git/refs/remotes/origin/master'
+2025-11-29 22:37:54.425 [info] > git rev-parse refs/remotes/origin/master [1ms]
+2025-11-29 22:37:54.430 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [0ms]
+2025-11-29 22:37:54.433 [info] > git status -z -uall [6ms]
+2025-11-29 22:37:57.663 [info] > git config --get commit.template [11ms]
+2025-11-29 22:37:57.665 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [3ms]
+2025-11-29 22:37:57.673 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/dzip_try_2/.git/refs/remotes/origin/master'
+2025-11-29 22:37:57.676 [info] > git rev-parse refs/remotes/origin/master [3ms]
+2025-11-29 22:37:57.692 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2025-11-29 22:37:57.702 [info] > git status -z -uall [18ms]
+2025-11-29 22:40:09.709 [info] > git show --textconv :coding-gpu/decompress_adaptive.py [3ms]
+2025-11-29 22:40:09.710 [info] > git ls-files --stage -- coding-gpu/decompress_adaptive.py [1ms]
+2025-11-29 22:40:09.713 [info] > git cat-file -s b32062fdbee2f30d6b5007df0df4a46dc0611614 [1ms]
+2025-11-29 22:40:11.592 [info] > git show --textconv :coding-gpu/compress.sh [11ms]
+2025-11-29 22:40:11.594 [info] > git ls-files --stage -- coding-gpu/compress.sh [2ms]
+2025-11-29 22:40:11.606 [info] > git cat-file -s 55b5f00e87cd4bc1d8a4e5f72da6736bfca83351 [3ms]
+2025-11-29 22:40:26.168 [info] > git blame --root --incremental d5f9ad5105df7802dc8b9b1f99050eecfb72b902 -- coding-gpu/compress.sh [3ms]
+2025-11-29 22:41:28.070 [info] > git config --get commit.template [3ms]
+2025-11-29 22:41:28.071 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [1ms]
+2025-11-29 22:41:28.073 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/dzip_try_2/.git/refs/remotes/origin/master'
+2025-11-29 22:41:28.074 [info] > git rev-parse refs/remotes/origin/master [1ms]
+2025-11-29 22:41:28.079 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2025-11-29 22:41:28.082 [info] > git status -z -uall [6ms]
+2025-11-29 22:42:27.614 [info] > git config --get commit.template [3ms]
+2025-11-29 22:42:27.615 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [1ms]
+2025-11-29 22:42:27.617 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/dzip_try_2/.git/refs/remotes/origin/master'
+2025-11-29 22:42:27.618 [info] > git rev-parse refs/remotes/origin/master [1ms]
+2025-11-29 22:42:27.623 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2025-11-29 22:42:27.626 [info] > git status -z -uall [6ms]
+2025-11-29 22:43:26.258 [info] > git config --get commit.template [2ms]
+2025-11-29 22:43:26.258 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [1ms]
+2025-11-29 22:43:26.260 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/dzip_try_2/.git/refs/remotes/origin/master'
+2025-11-29 22:43:26.261 [info] > git rev-parse refs/remotes/origin/master [1ms]
+2025-11-29 22:43:26.267 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2025-11-29 22:43:26.269 [info] > git status -z -uall [6ms]
+2025-11-29 22:44:25.002 [info] > git config --get commit.template [0ms]
+2025-11-29 22:44:25.006 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [1ms]
+2025-11-29 22:44:25.008 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/dzip_try_2/.git/refs/remotes/origin/master'
+2025-11-29 22:44:25.009 [info] > git rev-parse refs/remotes/origin/master [1ms]
+2025-11-29 22:44:25.015 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [0ms]
+2025-11-29 22:44:25.018 [info] > git status -z -uall [7ms]
+2025-11-29 22:45:23.838 [info] > git config --get commit.template [3ms]
+2025-11-29 22:45:23.839 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [1ms]
+2025-11-29 22:45:23.841 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/dzip_try_2/.git/refs/remotes/origin/master'
+2025-11-29 22:45:23.841 [info] > git rev-parse refs/remotes/origin/master [0ms]
+2025-11-29 22:45:23.847 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2025-11-29 22:45:23.850 [info] > git status -z -uall [6ms]
+2025-11-29 22:46:22.739 [info] > git config --get commit.template [0ms]
+2025-11-29 22:46:22.743 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [1ms]
+2025-11-29 22:46:22.745 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/dzip_try_2/.git/refs/remotes/origin/master'
+2025-11-29 22:46:22.746 [info] > git rev-parse refs/remotes/origin/master [1ms]
+2025-11-29 22:46:22.751 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2025-11-29 22:46:22.753 [info] > git status -z -uall [5ms]
+2025-11-29 22:47:21.847 [info] > git config --get commit.template [3ms]
+2025-11-29 22:47:21.848 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [1ms]
+2025-11-29 22:47:21.850 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/dzip_try_2/.git/refs/remotes/origin/master'
+2025-11-29 22:47:21.851 [info] > git rev-parse refs/remotes/origin/master [1ms]
+2025-11-29 22:47:21.856 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2025-11-29 22:47:21.860 [info] > git status -z -uall [7ms]
+2025-11-29 22:48:20.864 [info] > git config --get commit.template [3ms]
+2025-11-29 22:48:20.867 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [1ms]
+2025-11-29 22:48:20.870 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/dzip_try_2/.git/refs/remotes/origin/master'
+2025-11-29 22:48:20.870 [info] > git rev-parse refs/remotes/origin/master [1ms]
+2025-11-29 22:48:20.876 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2025-11-29 22:48:20.879 [info] > git status -z -uall [7ms]
+2025-11-29 22:49:19.806 [info] > git config --get commit.template [3ms]
+2025-11-29 22:49:19.807 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [1ms]
+2025-11-29 22:49:19.809 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/dzip_try_2/.git/refs/remotes/origin/master'
+2025-11-29 22:49:19.810 [info] > git rev-parse refs/remotes/origin/master [1ms]
+2025-11-29 22:49:19.815 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2025-11-29 22:49:19.818 [info] > git status -z -uall [6ms]
+2025-11-29 22:49:24.835 [info] > git config --get commit.template [8ms]
+2025-11-29 22:49:24.837 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [3ms]
+2025-11-29 22:49:24.842 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/dzip_try_2/.git/refs/remotes/origin/master'
+2025-11-29 22:49:24.843 [info] > git rev-parse refs/remotes/origin/master [1ms]
+2025-11-29 22:49:24.854 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2025-11-29 22:49:24.861 [info] > git status -z -uall [16ms]
+2025-11-29 22:49:33.331 [info] > git ls-files --stage -- coding-gpu/files_to_be_compressed/xor60.txt [1ms]
+2025-11-29 22:49:33.335 [info] > git cat-file -s 16f85184bef30d82f8bc68080a5a23f86fce23f4 [1ms]
+2025-11-29 22:49:33.346 [info] > git show --textconv :coding-gpu/files_to_be_compressed/xor60.txt [20ms]
+2025-11-29 23:04:52.833 [info] [main] Log level: Info
+2025-11-29 23:04:52.833 [info] [main] Validating found git in: "git"
+2025-11-29 23:04:52.833 [info] [main] Using git "2.52.0" from "git"
+2025-11-29 23:04:52.833 [info] [Model][doInitialScan] Initial repository scan started
+2025-11-29 23:04:52.833 [info] > git rev-parse --show-toplevel [2ms]
+2025-11-29 23:04:52.839 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [3ms]
+2025-11-29 23:04:52.844 [info] [Model][openRepository] Opened repository (path): /home/ruchir/coding/dzip_try_2
+2025-11-29 23:04:52.844 [info] [Model][openRepository] Opened repository (real path): /home/ruchir/coding/dzip_try_2
+2025-11-29 23:04:52.844 [info] [Model][openRepository] Opened repository (kind): repository
+2025-11-29 23:04:52.851 [info] > git config --get commit.template [3ms]
+2025-11-29 23:04:52.851 [info] > git rev-parse --show-toplevel [1ms]
+2025-11-29 23:04:52.856 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2025-11-29 23:04:52.859 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/dzip_try_2/.git/refs/remotes/origin/master'
+2025-11-29 23:04:52.859 [info] > git rev-parse --show-toplevel [3ms]
+2025-11-29 23:04:52.865 [info] > git rev-parse refs/remotes/origin/master [6ms]
+2025-11-29 23:04:52.871 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2025-11-29 23:04:52.872 [info] > git rev-parse --show-toplevel [11ms]
+2025-11-29 23:04:52.957 [info] > git status -z -uall [88ms]
+2025-11-29 23:04:52.992 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [25ms]
+2025-11-29 23:04:52.995 [info] > git rev-parse --show-toplevel [42ms]
+2025-11-29 23:04:52.998 [info] > git config --get --local branch.master.vscode-merge-base [3ms]
+2025-11-29 23:04:53.001 [info] > git config --get commit.template [9ms]
+2025-11-29 23:04:53.004 [info] > git rev-parse --show-toplevel [6ms]
+2025-11-29 23:04:53.009 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/origin/master refs/remotes/origin/master [8ms]
+2025-11-29 23:04:53.016 [info] > git merge-base refs/heads/master refs/remotes/origin/master [4ms]
+2025-11-29 23:04:53.018 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [9ms]
+2025-11-29 23:04:53.021 [info] [Model][openRepository] Opened repository (path): /home/ruchir/coding/dzip_try_2/libbsc
+2025-11-29 23:04:53.021 [info] [Model][openRepository] Opened repository (real path): /home/ruchir/coding/dzip_try_2/libbsc
+2025-11-29 23:04:53.021 [info] [Model][openRepository] Opened repository (kind): submodule
+2025-11-29 23:04:53.021 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [14ms]
+2025-11-29 23:04:53.027 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/dzip_try_2/.git/refs/remotes/origin/master'
+2025-11-29 23:04:53.028 [info] > git diff --name-status -z --diff-filter=ADMR --find-renames=50% a177031dcc5b4fa7f3a4a4b294e8642b4d713f6e...refs/remotes/origin/master -- [10ms]
+2025-11-29 23:04:53.029 [info] > git rev-parse refs/remotes/origin/master [2ms]
+2025-11-29 23:04:53.033 [info] > git rev-parse --show-toplevel [8ms]
+2025-11-29 23:04:53.033 [info] [Model][doInitialScan] Initial repository scan completed - repositories (2), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-11-29 23:04:53.034 [info] > git config --get commit.template [11ms]
+2025-11-29 23:04:53.034 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2025-11-29 23:04:53.038 [info] > git status -z -uall [7ms]
+2025-11-29 23:04:53.039 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2025-11-29 23:04:53.041 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/dzip_try_2/libbsc/.git/refs/remotes/origin/master'
+2025-11-29 23:04:53.042 [info] > git rev-parse refs/remotes/origin/master [1ms]
+2025-11-29 23:04:53.047 [info] > git status -z -uall [3ms]
+2025-11-29 23:04:53.048 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2025-11-29 23:04:53.054 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [3ms]
+2025-11-29 23:04:53.059 [info] > git config --get --local branch.master.vscode-merge-base [3ms]
+2025-11-29 23:04:53.062 [info] > git config --get commit.template [8ms]
+2025-11-29 23:04:53.064 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/origin/master refs/remotes/origin/master [3ms]
+2025-11-29 23:04:53.068 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [4ms]
+2025-11-29 23:04:53.071 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/dzip_try_2/libbsc/.git/refs/remotes/origin/master'
+2025-11-29 23:04:53.071 [info] > git merge-base refs/heads/master refs/remotes/origin/master [3ms]
+2025-11-29 23:04:53.074 [info] > git rev-parse refs/remotes/origin/master [3ms]
+2025-11-29 23:04:53.079 [info] > git diff --name-status -z --diff-filter=ADMR --find-renames=50% 44df278d1aeebc9e5fe60956084c11a907518be6...refs/remotes/origin/master -- [5ms]
+2025-11-29 23:04:53.079 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2025-11-29 23:04:53.080 [info] > git status -z -uall [4ms]
+2025-11-29 23:04:53.375 [info] > git check-ignore -v -z --stdin [1ms]
+2025-11-29 23:07:50.689 [info] > git check-ignore -v -z --stdin [2ms]
+2025-11-29 23:07:51.981 [info] > git check-ignore -v -z --stdin [11ms]
+2025-11-29 23:07:51.981 [info] > git check-ignore -v -z --stdin [1ms]
+2025-11-29 23:07:54.475 [info] > git check-ignore -v -z --stdin [3ms]
+2025-11-29 23:07:55.440 [info] > git check-ignore -v -z --stdin [3ms]
+2025-11-29 23:07:56.232 [info] > git check-ignore -v -z --stdin [1ms]
+2025-11-29 23:07:57.431 [info] > git check-ignore -v -z --stdin [3ms]
+2025-11-29 23:08:04.951 [info] > git check-ignore -v -z --stdin [3ms]
+2025-11-29 23:08:05.518 [info] > git config --get commit.template [3ms]
+2025-11-29 23:08:05.530 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2025-11-29 23:08:05.538 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/dzip_try_2/.git/refs/remotes/origin/master'
+2025-11-29 23:08:05.541 [info] > git rev-parse refs/remotes/origin/master [3ms]
+2025-11-29 23:08:05.559 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2025-11-29 23:08:05.561 [info] > git status -z -uall [12ms]
+2025-11-29 23:13:32.866 [info] [main] Log level: Info
+2025-11-29 23:13:32.866 [info] [main] Validating found git in: "git"
+2025-11-29 23:13:32.866 [info] [main] Using git "2.52.0" from "git"
+2025-11-29 23:13:32.866 [info] [Model][doInitialScan] Initial repository scan started
+2025-11-29 23:13:32.866 [info] > git rev-parse --show-toplevel [4ms]
+2025-11-29 23:13:32.866 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [3ms]
+2025-11-29 23:13:32.866 [info] [Model][openRepository] Opened repository (path): /home/ruchir/coding/dzip_try_2
+2025-11-29 23:13:32.866 [info] [Model][openRepository] Opened repository (real path): /home/ruchir/coding/dzip_try_2
+2025-11-29 23:13:32.866 [info] [Model][openRepository] Opened repository (kind): repository
+2025-11-29 23:13:32.866 [info] > git config --get commit.template [2ms]
+2025-11-29 23:13:32.866 [info] > git rev-parse --show-toplevel [1ms]
+2025-11-29 23:13:32.866 [info] > git rev-parse --show-toplevel [0ms]
+2025-11-29 23:13:32.866 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2025-11-29 23:13:32.866 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/dzip_try_2/.git/refs/remotes/origin/master'
+2025-11-29 23:13:32.866 [info] > git rev-parse --show-toplevel [2ms]
+2025-11-29 23:13:32.866 [info] > git rev-parse refs/remotes/origin/master [3ms]
+2025-11-29 23:13:32.866 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2025-11-29 23:13:32.866 [info] > git rev-parse --show-toplevel [7ms]
+2025-11-29 23:13:32.866 [info] > git status -z -uall [11ms]
+2025-11-29 23:13:32.866 [info] > git rev-parse --show-toplevel [4ms]
+2025-11-29 23:13:32.871 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [86ms]
+2025-11-29 23:13:32.895 [info] > git config --get --local branch.master.vscode-merge-base [22ms]
+2025-11-29 23:13:32.898 [info] > git config --get commit.template [27ms]
+2025-11-29 23:13:32.898 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [29ms]
+2025-11-29 23:13:32.900 [info] [Model][openRepository] Opened repository (path): /home/ruchir/coding/dzip_try_2/libbsc
+2025-11-29 23:13:32.900 [info] [Model][openRepository] Opened repository (real path): /home/ruchir/coding/dzip_try_2/libbsc
+2025-11-29 23:13:32.900 [info] [Model][openRepository] Opened repository (kind): submodule
+2025-11-29 23:13:32.907 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/origin/master refs/remotes/origin/master [9ms]
+2025-11-29 23:13:32.913 [info] > git rev-parse --show-toplevel [7ms]
+2025-11-29 23:13:32.913 [info] [Model][doInitialScan] Initial repository scan completed - repositories (2), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-11-29 23:13:32.913 [info] > git config --get commit.template [9ms]
+2025-11-29 23:13:32.914 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2025-11-29 23:13:32.914 [info] > git merge-base refs/heads/master refs/remotes/origin/master [5ms]
+2025-11-29 23:13:32.924 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/dzip_try_2/.git/refs/remotes/origin/master'
+2025-11-29 23:13:32.928 [info] > git rev-parse refs/remotes/origin/master [4ms]
+2025-11-29 23:13:32.933 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [11ms]
+2025-11-29 23:13:32.933 [info] > git diff --name-status -z --diff-filter=ADMR --find-renames=50% a177031dcc5b4fa7f3a4a4b294e8642b4d713f6e...refs/remotes/origin/master -- [17ms]
+2025-11-29 23:13:32.938 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/dzip_try_2/libbsc/.git/refs/remotes/origin/master'
+2025-11-29 23:13:32.938 [info] > git status -z -uall [8ms]
+2025-11-29 23:13:32.938 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [5ms]
+2025-11-29 23:13:32.939 [info] > git rev-parse refs/remotes/origin/master [1ms]
+2025-11-29 23:13:32.946 [info] > git status -z -uall [5ms]
+2025-11-29 23:13:32.946 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2025-11-29 23:13:32.953 [info] > git config --get commit.template [1ms]
+2025-11-29 23:13:32.953 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [3ms]
+2025-11-29 23:13:32.958 [info] > git config --get --local branch.master.vscode-merge-base [3ms]
+2025-11-29 23:13:32.963 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/origin/master refs/remotes/origin/master [2ms]
+2025-11-29 23:13:32.965 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [7ms]
+2025-11-29 23:13:32.967 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/dzip_try_2/libbsc/.git/refs/remotes/origin/master'
+2025-11-29 23:13:32.968 [info] > git merge-base refs/heads/master refs/remotes/origin/master [3ms]
+2025-11-29 23:13:32.971 [info] > git rev-parse refs/remotes/origin/master [4ms]
+2025-11-29 23:13:32.976 [info] > git diff --name-status -z --diff-filter=ADMR --find-renames=50% 44df278d1aeebc9e5fe60956084c11a907518be6...refs/remotes/origin/master -- [6ms]
+2025-11-29 23:13:32.976 [info] > git status -z -uall [3ms]
+2025-11-29 23:13:32.977 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2025-11-29 23:13:33.423 [info] > git check-ignore -v -z --stdin [3ms]
+2025-11-29 23:13:33.424 [info] > git check-ignore -v -z --stdin [2ms]
+2025-11-29 23:18:30.703 [info] > git check-ignore -v -z --stdin [1ms]
+2025-11-29 23:18:31.494 [info] > git config --get commit.template [12ms]
+2025-11-29 23:18:31.494 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2025-11-29 23:18:31.501 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/dzip_try_2/.git/refs/remotes/origin/master'
+2025-11-29 23:18:31.503 [info] > git rev-parse refs/remotes/origin/master [2ms]
+2025-11-29 23:18:31.520 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2025-11-29 23:18:31.535 [info] > git status -z -uall [22ms]
+2025-11-29 23:19:05.518 [info] > git config --get commit.template [10ms]
+2025-11-29 23:19:05.520 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [3ms]
+2025-11-29 23:19:05.525 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/dzip_try_2/.git/refs/remotes/origin/master'
+2025-11-29 23:19:05.527 [info] > git rev-parse refs/remotes/origin/master [2ms]
+2025-11-29 23:19:05.539 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2025-11-29 23:19:05.550 [info] > git status -z -uall [18ms]
+2025-11-29 23:20:01.986 [info] > git config --get commit.template [11ms]
+2025-11-29 23:20:01.986 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [1ms]
+2025-11-29 23:20:01.996 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/dzip_try_2/.git/refs/remotes/origin/master'
+2025-11-29 23:20:01.998 [info] > git rev-parse refs/remotes/origin/master [2ms]
+2025-11-29 23:20:02.011 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2025-11-29 23:20:02.032 [info] > git status -z -uall [27ms]
+2025-11-29 23:24:48.513 [info] > git config --get commit.template [3ms]
+2025-11-29 23:24:48.513 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [1ms]
+2025-11-29 23:24:48.515 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/dzip_try_2/.git/refs/remotes/origin/master'
+2025-11-29 23:24:48.516 [info] > git rev-parse refs/remotes/origin/master [1ms]
+2025-11-29 23:24:48.521 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2025-11-29 23:24:48.579 [info] > git status -z -uall [61ms] (cancelled)

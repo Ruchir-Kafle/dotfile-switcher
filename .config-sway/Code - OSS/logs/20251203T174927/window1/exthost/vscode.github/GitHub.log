@@ -1,0 +1,7 @@
+2025-12-03 17:49:29.530 [info] Log level: Info
+2025-12-03 17:49:29.642 [warning] [GitHubBranchProtectionProvider][updateRepositoryBranchProtection] Failed to update repository branch protection: No GitHub authentication session available.
+2025-12-03 17:49:30.176 [warning] [GitHubBranchProtectionProvider][updateRepositoryBranchProtection] Failed to update repository branch protection: No GitHub authentication session available.
+2025-12-03 17:49:48.730 [info] Log level: Info
+2025-12-03 17:49:58.651 [info] Log level: Info
+2025-12-03 17:50:02.360 [warning] [GitHubBranchProtectionProvider][updateRepositoryBranchProtection] Failed to update repository branch protection: No GitHub authentication session available.
+2025-12-03 17:50:04.638 [warning] [GitHubSourceControlHistoryItemDetailsProvider][_loadAssignableUsers] Failed to load assignable user(s) for mynotwo/A-Fast-Transformer-based-General-Purpose-LosslessCompressor: Error: No GitHub authentication session available.

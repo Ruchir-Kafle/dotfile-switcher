@@ -1,0 +1,23 @@
+72.16627550125122 secs6501/48828 Average loss: 1.8130
+72.14190888404846 secs7001/48828 Average loss: 1.8122
+72.15446591377258 secs7501/48828 Average loss: 1.8113
+72.15540432929993 secs8001/48828 Average loss: 1.8104
+====> Epoch: 1 Average loss: 1.8089047779loss: 1.8095
+Traceback (most recent call last):
+  File "/home/ruchir/coding/Dzip-torch/coding-gpu/train_bootstrap.py", line 160, in <module>
+    torch.save(model.state_dict(), FLAGS.model_weights_path)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ruchir/coding/Dzip-torch/.venv/lib/python3.13/site-packages/torch/serialization.py", line 966, in save
+    with _open_zipfile_writer(f) as opened_zipfile:
+         ~~~~~~~~~~~~~~~~~~~~^^^
+  File "/home/ruchir/coding/Dzip-torch/.venv/lib/python3.13/site-packages/torch/serialization.py", line 828, in _open_zipfile_writer
+    return container(name_or_buffer)  # type: ignore[arg-type]
+  File "/home/ruchir/coding/Dzip-torch/.venv/lib/python3.13/site-packages/torch/serialization.py", line 792, in __init__
+    torch._C.PyTorchFileWriter(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.name, get_crc32_options(), _get_storage_alignment()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+RuntimeError: Parent directory ~/coding/Dzip-torch/coding-gpu does not exist.
+Using ~/coding/Dzip-torch/coding-gpu/compress.sh for encoding

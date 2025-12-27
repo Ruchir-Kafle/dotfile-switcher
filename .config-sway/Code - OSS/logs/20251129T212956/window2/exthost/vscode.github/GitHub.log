@@ -1,0 +1,3 @@
+2025-11-29 21:31:46.628 [info] Log level: Info
+2025-11-29 21:31:49.957 [warning] [GitHubBranchProtectionProvider][updateRepositoryBranchProtection] Failed to update repository branch protection: No GitHub authentication session available.
+2025-11-29 22:08:12.906 [warning] [GitHubSourceControlHistoryItemDetailsProvider][_loadAssignableUsers] Failed to load assignable user(s) for mohit1997/Dzip-torch: Error: No GitHub authentication session available.

@@ -1,0 +1,9 @@
+2025-11-29 21:30:02.783 [info] Getting Manifest... redhat.java
+2025-11-29 21:30:04.512 [info] Installing extension: redhat.java {"productVersion":{"version":"1.106.0","date":"2025-11-12T18:50:51.418Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/ruchir/.vscode-oss/extensions/extensions.json","path":"/home/ruchir/.vscode-oss/extensions/extensions.json","scheme":"vscode-userdata"}}
+2025-11-29 21:30:10.433 [info] Getting Manifest... redhat.java
+2025-11-29 21:30:10.648 [info] Extension is already requested to install redhat.java vscode-userdata:/home/ruchir/.vscode-oss/extensions/extensions.json
+2025-11-29 21:30:11.801 [info] Extension signature verification result for redhat.java: Success. Executed: true. Duration: 526ms.
+2025-11-29 21:30:12.070 [info] Extracted extension to file:///home/ruchir/.vscode-oss/extensions/redhat.java-1.50.0-universal: redhat.java
+2025-11-29 21:30:12.077 [info] Renamed to /home/ruchir/.vscode-oss/extensions/redhat.java-1.50.0-universal
+2025-11-29 21:30:12.087 [info] Marked extension as removed redhat.java-1.47.0-linux-x64
+2025-11-29 21:30:12.092 [info] Extension installed successfully: redhat.java vscode-userdata:/home/ruchir/.vscode-oss/extensions/extensions.json

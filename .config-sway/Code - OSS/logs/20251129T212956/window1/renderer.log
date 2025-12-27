@@ -1,0 +1,17 @@
+2025-11-29 21:29:57.295 [info] Started local extension host with pid 12455.
+2025-11-29 21:29:57.584 [error] Extension 'ms-python.debugpy CANNOT USE these API proposals 'portsAttributes, debugVisualization, contribViewsWelcome'. You MUST start in extension development mode or use the --enable-proposed-api command line flag
+2025-11-29 21:29:57.585 [error] Extension 'ms-python.python CANNOT USE these API proposals 'contribEditorContentMenu, quickPickSortByLabel, testObserver, quickPickItemTooltip, terminalDataWriteEvent, terminalExecuteCommandEvent, codeActionAI, notebookReplDocument, notebookVariableProvider'. You MUST start in extension development mode or use the --enable-proposed-api command line flag
+2025-11-29 21:29:57.585 [error] Extension 'ms-python.vscode-python-envs CANNOT USE these API proposals 'terminalShellEnv'. You MUST start in extension development mode or use the --enable-proposed-api command line flag
+2025-11-29 21:29:57.609 [error] [ms-python.python]: editor/content is a proposed menu identifier. It requires 'package.json#enabledApiProposals: ["contribEditorContentMenu"]' and is only available when running out of dev or with the following command line switch: --enable-proposed-api ms-python.python
+2025-11-29 21:29:59.795 [error] An unknown error occurred. Please consult the log for more details.
+2025-11-29 21:30:00.221 [info] [perf] Render performance baseline is 17ms
+2025-11-29 21:30:01.764 [info] Auto updating outdated extensions. redhat.java
+2025-11-29 21:30:06.887 [info] Started local extension host with pid 12674.
+2025-11-29 21:30:07.029 [error] Extension 'ms-python.debugpy CANNOT USE these API proposals 'portsAttributes, debugVisualization, contribViewsWelcome'. You MUST start in extension development mode or use the --enable-proposed-api command line flag
+2025-11-29 21:30:07.029 [error] Extension 'ms-python.python CANNOT USE these API proposals 'contribEditorContentMenu, quickPickSortByLabel, testObserver, quickPickItemTooltip, terminalDataWriteEvent, terminalExecuteCommandEvent, codeActionAI, notebookReplDocument, notebookVariableProvider'. You MUST start in extension development mode or use the --enable-proposed-api command line flag
+2025-11-29 21:30:07.029 [error] Extension 'ms-python.vscode-python-envs CANNOT USE these API proposals 'terminalShellEnv'. You MUST start in extension development mode or use the --enable-proposed-api command line flag
+2025-11-29 21:30:07.034 [error] [ms-python.python]: editor/content is a proposed menu identifier. It requires 'package.json#enabledApiProposals: ["contribEditorContentMenu"]' and is only available when running out of dev or with the following command line switch: --enable-proposed-api ms-python.python
+2025-11-29 21:30:09.428 [info] Auto updating outdated extensions. redhat.java
+2025-11-29 21:30:09.479 [info] [perf] Render performance baseline is 12ms
+2025-11-29 21:30:12.091 [error] Unknown error while installing extension redhat.java: Unknown: Unknown error while installing extension redhat.java
+    at Wh.installFromGallery (file:///usr/lib/code/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:74:1669)

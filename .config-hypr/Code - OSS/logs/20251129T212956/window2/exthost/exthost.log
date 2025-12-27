@@ -1,0 +1,58 @@
+2025-11-29 21:31:46.410 [info] Extension host with pid 13072 started
+2025-11-29 21:31:46.410 [info] Skipping acquiring lock for /home/ruchir/.config/Code - OSS/User/workspaceStorage/4b0cab6e257f36d3460dec4dc5ae6f95.
+2025-11-29 21:31:46.493 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2025-11-29 21:31:46.511 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-11-29 21:31:46.532 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*'
+2025-11-29 21:31:46.539 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-11-29 21:31:46.573 [info] Eager extensions activated
+2025-11-29 21:31:46.574 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-11-29 21:31:46.575 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-11-29 21:31:46.585 [info] ExtensionService#_doActivateExtension esbenp.prettier-vscode, startup: false, activationEvent: 'onStartupFinished'
+2025-11-29 21:31:49.719 [info] ExtensionService#_doActivateExtension vscode.git, startup: false, activationEvent: 'api', root cause: vscode.github
+2025-11-29 21:31:49.755 [info] ExtensionService#_doActivateExtension bradlc.vscode-tailwindcss, startup: false, activationEvent: 'onStartupFinished'
+2025-11-29 21:31:49.775 [info] ExtensionService#_doActivateExtension ritwickdey.LiveServer, startup: false, activationEvent: 'onStartupFinished'
+2025-11-29 21:32:01.337 [info] ExtensionService#_doActivateExtension vscode.extension-editing, startup: false, activationEvent: 'onLanguage:markdown'
+2025-11-29 21:32:01.346 [info] ExtensionService#_doActivateExtension vscode.markdown-language-features, startup: false, activationEvent: 'onLanguage:markdown'
+2025-11-29 21:32:01.586 [info] ExtensionService#_doActivateExtension vscode.markdown-math, startup: false, activationEvent: 'api', root cause: vscode.markdown-language-features
+2025-11-29 21:32:04.838 [info] ExtensionService#_doActivateExtension vscode.terminal-suggest, startup: false, activationEvent: 'onTerminalShellIntegration:*'
+2025-11-29 21:35:43.165 [info] ExtensionService#_doActivateExtension vscode.npm, startup: false, activationEvent: 'onTerminalQuickFixRequest:ms-vscode.npm-command'
+2025-11-29 22:01:20.919 [info] ExtensionService#_doActivateExtension ms-python.python, startup: false, activationEvent: 'onLanguage:python', root cause: ms-python.debugpy
+2025-11-29 22:01:21.082 [info] ExtensionService#_doActivateExtension ms-python.vscode-python-envs, startup: false, activationEvent: 'onLanguage:python'
+2025-11-29 22:01:21.163 [info] ExtensionService#_doActivateExtension ms-python.debugpy, startup: false, activationEvent: 'onLanguage:python'
+2025-11-29 22:01:21.196 [error] Activating extension ms-python.debugpy failed due to an error:
+2025-11-29 22:01:21.196 [error] Error: Extension 'ms-python.debugpy' CANNOT use API proposal: portsAttributes.
+Its package.json#enabledApiProposals-property declares:  but NOT portsAttributes.
+ The missing proposal MUST be added and you must start in extension development mode or use the following command line switch: --enable-proposed-api ms-python.debugpy
+	at T (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:108:34303)
+	at Object.registerPortAttributesProvider (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:210:119658)
+	at t.registerDebugger (/home/ruchir/.vscode-oss/extensions/ms-python.debugpy-2025.14.1-linux-x64/dist/extension.js:2:862293)
+	at e.activate (/home/ruchir/.vscode-oss/extensions/ms-python.debugpy-2025.14.1-linux-x64/dist/extension.js:2:1113992)
+	at EA.kb (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:118:15356)
+	at EA.jb (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:118:15101)
+	at file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:118:13259
+	at async Uy.n (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:114:13382)
+	at async Uy.m (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:114:13345)
+	at async Uy.l (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:114:12801)
+2025-11-29 22:01:22.240 [error] Error: Extension 'ms-python.python' CANNOT use API proposal: testObserver.
+Its package.json#enabledApiProposals-property declares:  but NOT testObserver.
+ The missing proposal MUST be added and you must start in extension development mode or use the following command line switch: --enable-proposed-api ms-python.python
+	at T (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:108:34303)
+	at get testResults (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:210:103150)
+	at x.activate (/home/ruchir/.vscode-oss/extensions/ms-python.python-2025.16.0-universal/out/client/extension.js:2:946549)
+	at /home/ruchir/.vscode-oss/extensions/ms-python.python-2025.16.0-universal/out/client/extension.js:2:2457
+	at Array.map (<anonymous>)
+	at v.activateWorkspace (/home/ruchir/.vscode-oss/extensions/ms-python.python-2025.16.0-universal/out/client/extension.js:2:2447)
+2025-11-29 22:23:36.003 [info] Extension host terminating: renderer closed the MessagePort
+2025-11-29 22:23:36.010 [error] TypeError: Cannot read properties of undefined (reading 'subscriptions')
+	at Object.X [as deactivate] (/home/ruchir/.vscode-oss/extensions/ms-python.vscode-python-envs-1.10.0-universal/dist/extension.js:2:668378)
+	at xX.eb (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:118:11850)
+	at file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:118:10000
+	at Array.map (<anonymous>)
+	at xX.$ (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:118:9988)
+	at xX.terminate (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:118:10231)
+	at rN.terminate (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:120:914)
+	at Fs (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:402:10411)
+	at MessagePortMain.<anonymous> (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:402:6949)
+	at MessagePortMain.emit (node:events:519:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2949)
+2025-11-29 22:23:36.013 [info] Extension host with pid 13072 exiting with code 0

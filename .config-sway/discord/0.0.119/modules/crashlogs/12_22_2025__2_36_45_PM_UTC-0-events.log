@@ -1,0 +1,87 @@
+12/22/2025, 2:36:45 PM UTC 0: 
+
+----------------------------------------------
+12/22/2025, 2:36:45 PM UTC 1: Discord starting: {"releaseChannel":"stable","version":"0.0.119"}, modulepath: /home/ruchir/.config/discord/0.0.119/modules
+12/22/2025, 2:36:45 PM UTC 2: ✅ webContents.created web1 ""
+12/22/2025, 2:36:45 PM UTC 3: ✅ window.created win1 "discord"
+12/22/2025, 2:36:45 PM UTC 4: ✅ webContents.did-finish-load web1
+12/22/2025, 2:36:52 PM UTC 5: ✅ webContents.created web2 ""
+12/22/2025, 2:36:52 PM UTC 6: ✅ window.created win2 "Discord"
+12/22/2025, 2:36:53 PM UTC 7: ✅ webContents.did-finish-load web2
+12/22/2025, 2:36:54 PM UTC 8: window.close win1
+12/22/2025, 2:36:54 PM UTC 9: webContents.destroyed web1
+12/22/2025, 2:36:54 PM UTC 10: window.closed win1
+12/22/2025, 9:31:53 PM UTC 11: window.close win2
+12/22/2025, 10:32:10 PM UTC 0: 
+
+----------------------------------------------
+12/23/2025, 2:41:53 AM UTC 0: 
+
+----------------------------------------------
+12/23/2025, 2:41:53 AM UTC 1: Discord starting: {"releaseChannel":"stable","version":"0.0.119"}, modulepath: /home/ruchir/.config/discord/0.0.119/modules
+12/23/2025, 2:41:53 AM UTC 2: ✅ webContents.created web1 ""
+12/23/2025, 2:41:53 AM UTC 3: ✅ window.created win1 "discord"
+12/23/2025, 2:41:53 AM UTC 4: ✅ webContents.did-finish-load web1
+12/23/2025, 2:41:54 AM UTC 5: ✅ webContents.created web2 ""
+12/23/2025, 2:41:54 AM UTC 6: ✅ window.created win2 "Discord"
+12/23/2025, 2:41:56 AM UTC 7: ✅ webContents.did-finish-load web2
+12/23/2025, 2:41:56 AM UTC 8: window.close win1
+12/23/2025, 2:41:56 AM UTC 9: webContents.destroyed web1
+12/23/2025, 2:41:56 AM UTC 10: window.closed win1
+12/23/2025, 2:53:30 PM UTC 0: 
+
+----------------------------------------------
+12/23/2025, 2:53:30 PM UTC 1: Discord starting: {"releaseChannel":"stable","version":"0.0.119"}, modulepath: /home/ruchir/.config/discord/0.0.119/modules
+12/23/2025, 2:53:30 PM UTC 2: ✅ webContents.created web1 ""
+12/23/2025, 2:53:30 PM UTC 3: ✅ window.created win1 "discord"
+12/23/2025, 2:53:30 PM UTC 4: ✅ webContents.did-finish-load web1
+12/23/2025, 2:53:31 PM UTC 5: ✅ webContents.created web2 ""
+12/23/2025, 2:53:31 PM UTC 6: ✅ window.created win2 "Discord"
+12/23/2025, 2:53:32 PM UTC 7: ✅ webContents.did-finish-load web2
+12/23/2025, 2:53:33 PM UTC 8: window.close win1
+12/23/2025, 2:53:33 PM UTC 9: webContents.destroyed web1
+12/23/2025, 2:53:33 PM UTC 10: window.closed win1
+12/23/2025, 4:26:04 PM UTC 11: window.close win2
+12/25/2025, 12:19:34 AM UTC 0: 
+
+----------------------------------------------
+12/25/2025, 12:19:34 AM UTC 1: Discord starting: {"releaseChannel":"stable","version":"0.0.119"}, modulepath: /home/ruchir/.config/discord/0.0.119/modules
+12/25/2025, 12:19:34 AM UTC 2: ✅ webContents.created web1 ""
+12/25/2025, 12:19:34 AM UTC 3: ✅ window.created win1 "discord"
+12/25/2025, 12:19:34 AM UTC 4: ✅ webContents.did-finish-load web1
+12/25/2025, 12:19:35 AM UTC 5: ✅ webContents.created web2 ""
+12/25/2025, 12:19:35 AM UTC 6: ✅ window.created win2 "Discord"
+12/25/2025, 12:19:37 AM UTC 7: ✅ webContents.did-finish-load web2
+12/25/2025, 12:19:38 AM UTC 8: window.close win1
+12/25/2025, 12:19:38 AM UTC 9: webContents.destroyed web1
+12/25/2025, 12:19:38 AM UTC 10: window.closed win1
+12/25/2025, 1:24:50 AM UTC 11: before-quit
+12/25/2025, 1:41:35 AM UTC 0: 
+
+----------------------------------------------
+12/25/2025, 1:41:35 AM UTC 1: Discord starting: {"releaseChannel":"stable","version":"0.0.119"}, modulepath: /home/ruchir/.config/discord/0.0.119/modules
+12/25/2025, 1:41:35 AM UTC 2: ✅ webContents.created web1 ""
+12/25/2025, 1:41:35 AM UTC 3: ✅ window.created win1 "discord"
+12/25/2025, 1:41:35 AM UTC 4: ✅ webContents.did-finish-load web1
+12/25/2025, 1:41:36 AM UTC 5: ✅ webContents.created web2 ""
+12/25/2025, 1:41:36 AM UTC 6: ✅ window.created win2 "Discord"
+12/25/2025, 1:41:37 AM UTC 7: ✅ webContents.did-finish-load web2
+12/25/2025, 1:41:38 AM UTC 8: window.close win1
+12/25/2025, 1:41:38 AM UTC 9: webContents.destroyed web1
+12/25/2025, 1:41:38 AM UTC 10: window.closed win1
+12/25/2025, 1:41:40 AM UTC 11: window.close win2
+12/25/2025, 1:53:02 AM UTC 12: before-quit
+12/25/2025, 2:28:34 AM UTC 0: 
+
+----------------------------------------------
+12/25/2025, 2:28:34 AM UTC 1: Discord starting: {"releaseChannel":"stable","version":"0.0.119"}, modulepath: /home/ruchir/.config/discord/0.0.119/modules
+12/25/2025, 2:28:34 AM UTC 2: ✅ webContents.created web1 ""
+12/25/2025, 2:28:34 AM UTC 3: ✅ window.created win1 "discord"
+12/25/2025, 2:28:34 AM UTC 4: ✅ webContents.did-finish-load web1
+12/25/2025, 2:28:35 AM UTC 5: ✅ webContents.created web2 ""
+12/25/2025, 2:28:35 AM UTC 6: ✅ window.created win2 "Discord"
+12/25/2025, 2:28:37 AM UTC 7: ✅ webContents.did-finish-load web2
+12/25/2025, 2:28:37 AM UTC 8: window.close win1
+12/25/2025, 2:28:37 AM UTC 9: webContents.destroyed web1
+12/25/2025, 2:28:37 AM UTC 10: window.closed win1
+12/25/2025, 2:43:28 AM UTC 11: before-quit

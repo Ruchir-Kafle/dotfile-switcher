@@ -1,0 +1,42 @@
+2025-11-29 21:29:58.655 [info] [main] Log level: Info
+2025-11-29 21:29:58.655 [info] [main] Validating found git in: "git"
+2025-11-29 21:29:58.655 [info] [main] Using git "2.51.2" from "git"
+2025-11-29 21:29:58.655 [info] [Model][doInitialScan] Initial repository scan started
+2025-11-29 21:29:58.655 [info] > git rev-parse --show-toplevel [2ms]
+2025-11-29 21:29:58.655 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [3ms]
+2025-11-29 21:29:58.655 [info] [Model][openRepository] Opened repository (path): /home/ruchir/coding/Dzip-torch
+2025-11-29 21:29:58.655 [info] [Model][openRepository] Opened repository (real path): /home/ruchir/coding/Dzip-torch
+2025-11-29 21:29:58.655 [info] [Model][openRepository] Opened repository (kind): repository
+2025-11-29 21:29:58.655 [info] > git rev-parse --show-toplevel [4ms]
+2025-11-29 21:29:58.655 [info] > git config --get commit.template [6ms]
+2025-11-29 21:29:58.655 [info] > git rev-parse --show-toplevel [6ms]
+2025-11-29 21:29:58.655 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [5ms]
+2025-11-29 21:29:58.655 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/Dzip-torch/.git/refs/remotes/origin/master'
+2025-11-29 21:29:58.655 [info] > git rev-parse --show-toplevel [7ms]
+2025-11-29 21:29:58.655 [info] > git rev-parse refs/remotes/origin/master [6ms]
+2025-11-29 21:29:58.655 [info] > git rev-parse --show-toplevel [5ms]
+2025-11-29 21:29:58.657 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2025-11-29 21:29:58.669 [info] > git rev-parse --show-toplevel [12ms]
+2025-11-29 21:29:58.670 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-11-29 21:29:58.963 [info] > git show --textconv :coding-gpu/compress.sh [3ms]
+2025-11-29 21:29:58.964 [info] > git ls-files --stage -- coding-gpu/compress.sh [1ms]
+2025-11-29 21:29:58.967 [info] > git cat-file -s 55b5f00e87cd4bc1d8a4e5f72da6736bfca83351 [1ms]
+2025-11-29 21:29:58.979 [info] > git blame --root --incremental a177031dcc5b4fa7f3a4a4b294e8642b4d713f6e -- coding-gpu/compress.sh [3ms]
+2025-11-29 21:29:59.138 [info] > git check-ignore -v -z --stdin [1ms]
+2025-11-29 21:29:59.227 [info] > git status -z -uall [575ms]
+2025-11-29 21:29:59.236 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [3ms]
+2025-11-29 21:29:59.240 [info] > git config --get --local branch.master.vscode-merge-base [2ms]
+2025-11-29 21:29:59.243 [info] > git config --get commit.template [7ms]
+2025-11-29 21:29:59.244 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/origin/master refs/remotes/origin/master [2ms]
+2025-11-29 21:29:59.249 [info] > git merge-base refs/heads/master refs/remotes/origin/master [2ms]
+2025-11-29 21:29:59.252 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [3ms]
+2025-11-29 21:29:59.254 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ruchir/coding/Dzip-torch/.git/refs/remotes/origin/master'
+2025-11-29 21:29:59.255 [info] > git diff --name-status -z --diff-filter=ADMR --find-renames=50% a177031dcc5b4fa7f3a4a4b294e8642b4d713f6e...refs/remotes/origin/master -- [3ms]
+2025-11-29 21:29:59.255 [info] > git rev-parse refs/remotes/origin/master [1ms]
+2025-11-29 21:29:59.262 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2025-11-29 21:29:59.709 [info] > git status -z -uall [450ms]
+2025-11-29 21:30:07.291 [info] [main] Log level: Info
+2025-11-29 21:30:07.291 [info] [main] Validating found git in: "git"
+2025-11-29 21:30:07.291 [info] [main] Using git "2.51.2" from "git"
+2025-11-29 21:30:07.291 [info] [Model][doInitialScan] Initial repository scan started
+2025-11-29 21:30:07.291 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (0), unsafe repositories (0)

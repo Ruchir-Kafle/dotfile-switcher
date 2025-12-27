@@ -1,0 +1,94 @@
+2025-11-29 22:24:03.000 [info] Extension host with pid 38350 started
+2025-11-29 22:24:03.000 [info] Skipping acquiring lock for /home/ruchir/.config/Code - OSS/User/workspaceStorage/4b0cab6e257f36d3460dec4dc5ae6f95.
+2025-11-29 22:24:03.184 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2025-11-29 22:24:03.202 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-11-29 22:24:03.212 [info] ExtensionService#_doActivateExtension ms-python.python, startup: false, activationEvent: 'onLanguage:python', root cause: ms-python.debugpy
+2025-11-29 22:24:03.324 [info] ExtensionService#_doActivateExtension ms-python.vscode-python-envs, startup: false, activationEvent: 'onLanguage:python'
+2025-11-29 22:24:03.382 [info] ExtensionService#_doActivateExtension vscode.terminal-suggest, startup: false, activationEvent: 'onTerminalShellIntegration:*'
+2025-11-29 22:24:03.503 [info] ExtensionService#_doActivateExtension ms-python.debugpy, startup: false, activationEvent: 'onLanguage:python'
+2025-11-29 22:24:03.542 [error] Activating extension ms-python.debugpy failed due to an error:
+2025-11-29 22:24:03.543 [error] Error: Extension 'ms-python.debugpy' CANNOT use API proposal: portsAttributes.
+Its package.json#enabledApiProposals-property declares:  but NOT portsAttributes.
+ The missing proposal MUST be added and you must start in extension development mode or use the following command line switch: --enable-proposed-api ms-python.debugpy
+	at T (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:108:34303)
+	at Object.registerPortAttributesProvider (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:210:119658)
+	at t.registerDebugger (/home/ruchir/.vscode-oss/extensions/ms-python.debugpy-2025.14.1-linux-x64/dist/extension.js:2:862293)
+	at e.activate (/home/ruchir/.vscode-oss/extensions/ms-python.debugpy-2025.14.1-linux-x64/dist/extension.js:2:1113992)
+	at EA.kb (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:118:15356)
+	at EA.jb (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:118:15101)
+	at file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:118:13259
+	at async Uy.n (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:114:13382)
+	at async Uy.m (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:114:13345)
+	at async Uy.l (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:114:12801)
+2025-11-29 22:24:03.562 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2025-11-29 22:24:03.569 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2025-11-29 22:24:03.601 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-11-29 22:24:03.674 [info] Eager extensions activated
+2025-11-29 22:24:03.680 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-11-29 22:24:03.682 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-11-29 22:24:03.692 [info] ExtensionService#_doActivateExtension bradlc.vscode-tailwindcss, startup: false, activationEvent: 'onStartupFinished'
+2025-11-29 22:24:03.714 [info] ExtensionService#_doActivateExtension esbenp.prettier-vscode, startup: false, activationEvent: 'onStartupFinished'
+2025-11-29 22:24:03.758 [info] ExtensionService#_doActivateExtension ritwickdey.LiveServer, startup: false, activationEvent: 'onStartupFinished'
+2025-11-29 22:24:04.551 [error] Error: Extension 'ms-python.python' CANNOT use API proposal: testObserver.
+Its package.json#enabledApiProposals-property declares:  but NOT testObserver.
+ The missing proposal MUST be added and you must start in extension development mode or use the following command line switch: --enable-proposed-api ms-python.python
+	at T (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:108:34303)
+	at get testResults (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:210:103150)
+	at x.activate (/home/ruchir/.vscode-oss/extensions/ms-python.python-2025.16.0-universal/out/client/extension.js:2:946549)
+	at /home/ruchir/.vscode-oss/extensions/ms-python.python-2025.16.0-universal/out/client/extension.js:2:2457
+	at Array.map (<anonymous>)
+	at v.activateWorkspace (/home/ruchir/.vscode-oss/extensions/ms-python.python-2025.16.0-universal/out/client/extension.js:2:2447)
+2025-11-29 22:27:48.458 [info] ExtensionService#_doActivateExtension vscode.npm, startup: false, activationEvent: 'onTerminalQuickFixRequest:ms-vscode.npm-command'
+2025-11-29 22:29:22.361 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:jsonc'
+2025-11-29 22:29:22.367 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2025-11-29 22:29:22.401 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2025-11-29 23:04:51.657 [info] Extension host terminating: renderer closed the MessagePort
+2025-11-29 23:04:51.666 [error] TypeError: Cannot read properties of undefined (reading 'subscriptions')
+	at Object.X [as deactivate] (/home/ruchir/.vscode-oss/extensions/ms-python.vscode-python-envs-1.10.0-universal/dist/extension.js:2:668378)
+	at xX.eb (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:118:11850)
+	at file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:118:10000
+	at Array.map (<anonymous>)
+	at xX.$ (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:118:9988)
+	at xX.terminate (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:118:10231)
+	at rN.terminate (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:120:914)
+	at Fs (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:402:10411)
+	at MessagePortMain.<anonymous> (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:402:6949)
+	at MessagePortMain.emit (node:events:519:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2949)
+2025-11-29 23:04:51.669 [info] Extension host with pid 38350 exiting with code 0
+2025-11-29 23:04:52.539 [info] Extension host with pid 42650 started
+2025-11-29 23:04:52.539 [info] Skipping acquiring lock for /home/ruchir/.config/Code - OSS/User/workspaceStorage/4b0cab6e257f36d3460dec4dc5ae6f95.
+2025-11-29 23:04:52.676 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2025-11-29 23:04:52.692 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-11-29 23:04:52.702 [info] ExtensionService#_doActivateExtension vscode.terminal-suggest, startup: false, activationEvent: 'onTerminalShellIntegration:*'
+2025-11-29 23:04:52.760 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2025-11-29 23:04:52.773 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2025-11-29 23:04:52.801 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-11-29 23:04:52.865 [info] Eager extensions activated
+2025-11-29 23:04:52.872 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-11-29 23:04:52.873 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-11-29 23:04:52.884 [info] ExtensionService#_doActivateExtension bradlc.vscode-tailwindcss, startup: false, activationEvent: 'onStartupFinished'
+2025-11-29 23:04:52.906 [info] ExtensionService#_doActivateExtension esbenp.prettier-vscode, startup: false, activationEvent: 'onStartupFinished'
+2025-11-29 23:04:52.948 [info] ExtensionService#_doActivateExtension ritwickdey.LiveServer, startup: false, activationEvent: 'onStartupFinished'
+2025-11-29 23:07:18.530 [info] ExtensionService#_doActivateExtension vscode.npm, startup: false, activationEvent: 'onTerminalQuickFixRequest:ms-vscode.npm-command'
+2025-11-29 23:13:31.713 [info] Extension host terminating: renderer closed the MessagePort
+2025-11-29 23:13:31.718 [info] Extension host with pid 42650 exiting with code 0
+2025-11-29 23:13:32.457 [info] Extension host with pid 56130 started
+2025-11-29 23:13:32.457 [info] Skipping acquiring lock for /home/ruchir/.config/Code - OSS/User/workspaceStorage/4b0cab6e257f36d3460dec4dc5ae6f95.
+2025-11-29 23:13:32.552 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2025-11-29 23:13:32.568 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-11-29 23:13:32.604 [info] ExtensionService#_doActivateExtension vscode.terminal-suggest, startup: false, activationEvent: 'onTerminalShellIntegration:*'
+2025-11-29 23:13:32.643 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2025-11-29 23:13:32.670 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2025-11-29 23:13:32.698 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-11-29 23:13:32.774 [info] Eager extensions activated
+2025-11-29 23:13:32.787 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-11-29 23:13:32.788 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-11-29 23:13:32.798 [info] ExtensionService#_doActivateExtension bradlc.vscode-tailwindcss, startup: false, activationEvent: 'onStartupFinished'
+2025-11-29 23:13:32.820 [info] ExtensionService#_doActivateExtension esbenp.prettier-vscode, startup: false, activationEvent: 'onStartupFinished'
+2025-11-29 23:13:32.864 [info] ExtensionService#_doActivateExtension ritwickdey.LiveServer, startup: false, activationEvent: 'onStartupFinished'
+2025-11-29 23:18:31.546 [warning] [Decorations] CAPPING events from decorations provider vscode.git 812
+2025-11-29 23:19:05.560 [warning] [Decorations] CAPPING events from decorations provider vscode.git 1079
+2025-11-29 23:20:02.053 [warning] [Decorations] CAPPING events from decorations provider vscode.git 7140
+2025-11-29 23:24:48.568 [warning] [Decorations] CAPPING events from decorations provider vscode.git 13762
+2025-11-29 23:45:56.807 [info] ExtensionService#_doActivateExtension vscode.npm, startup: false, activationEvent: 'onTerminalQuickFixRequest:ms-vscode.npm-command'
